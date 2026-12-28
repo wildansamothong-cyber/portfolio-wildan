@@ -1,0 +1,3531 @@
+<!DOCTYPE html>
+<html lang="th" style="--app-font: &quot;IBM Plex Sans Thai&quot;, &quot;Leelawadee UI&quot;, &quot;Tahoma&quot;, sans-serif;"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="portfolio-readonly" content="true">
+  <title>แฟ้มสะสมผลงานวิชาการ — นายวิล์ดาน สมอทอง</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&amp;family=Kanit:wght@400;500;600;700&amp;family=Prompt:wght@400;500;600;700&amp;family=Sarabun:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    /* ===== 3-Color Semantic Theme System ===== */
+    :root {
+      --bg: #FFFFFF;
+      --ink: #1E293B;
+      --accent: #1D4ED8;
+      --on-accent: #FFFFFF;
+      --ink-soft: rgba(30, 41, 59, 0.78);
+      --ink-muted: rgba(30, 41, 59, 0.58);
+      --border: rgba(30, 41, 59, 0.14);
+      --accent-soft: rgba(29, 78, 216, 0.08);
+      --accent-tint: rgba(29, 78, 216, 0.04);
+      --accent-border: rgba(29, 78, 216, 0.28);
+      --shadow-sm: 0 2px 10px rgba(30, 41, 59, 0.06);
+      --shadow-md: 0 10px 28px rgba(30, 41, 59, 0.10);
+      --canvas-grid: rgba(29, 78, 216, 0.12);
+      --app-font: "IBM Plex Sans Thai", "Leelawadee UI", "Tahoma", sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0F172A;
+      --ink: #F8FAFC;
+      --accent: #60A5FA;
+      --on-accent: #0F172A;
+      --ink-soft: rgba(248, 250, 252, 0.84);
+      --ink-muted: rgba(248, 250, 252, 0.62);
+      --border: rgba(248, 250, 252, 0.16);
+      --accent-soft: rgba(96, 165, 250, 0.14);
+      --accent-tint: rgba(96, 165, 250, 0.06);
+      --accent-border: rgba(96, 165, 250, 0.36);
+      --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.42);
+      --canvas-grid: rgba(96, 165, 250, 0.16);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--app-font);
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color 220ms ease, color 220ms ease;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ===== Header & Tabs ===== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 17px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: var(--on-accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .nav-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--ink-soft);
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 500;
+      padding: 7px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .nav-btn:hover {
+      background: var(--accent-tint);
+      color: var(--accent);
+    }
+
+    .nav-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent-border);
+      font-weight: 600;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn, .pill-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      border-radius: 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 11px;
+      transition: all 150ms ease;
+      white-space: nowrap;
+    }
+
+    .icon-btn:hover, .pill-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-tint);
+    }
+
+    .icon-btn:disabled, .pill-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .pill-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--on-accent);
+    }
+
+    .pill-btn.primary:hover {
+      opacity: 0.92;
+      color: var(--on-accent);
+    }
+
+    .pill-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--on-accent);
+    }
+
+    .mobile-menu-btn { display: none; }
+
+    .mobile-nav {
+      border-top: 1px solid var(--border);
+      padding: 10px 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      background: var(--bg);
+    }
+
+    .mobile-nav .nav-btn {
+      text-align: left;
+      width: 100%;
+      padding: 10px 12px;
+    }
+
+    @media (max-width: 860px) {
+      .desktop-nav { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+      .btn-label-hide-sm { display: none; }
+    }
+
+    /* ===== Editor Top Toolbar ===== */
+    .editor-bar {
+      background: var(--accent-tint);
+      border-bottom: 1px solid var(--accent-border);
+      padding: 10px 16px;
+      z-index: 35;
+    }
+
+    .editor-bar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .toolbar-select {
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+    }
+
+    .toolbar-label {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    /* ===== Main Workspace (Multi-Sheet Stack) ===== */
+    .main-area {
+      flex: 1;
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 12px 36px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .sheets-stack {
+      width: 100%;
+      max-width: 960px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .sheet-block {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .sheet-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      font-size: 13px;
+    }
+
+    .sheet-bar-title {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .canvas-shell {
+      width: 100%;
+      max-width: 960px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      background: var(--bg);
+      transition: box-shadow 220ms ease, border-color 220ms ease;
+    }
+
+    body.is-editing .canvas-shell {
+      border: 2px dashed var(--accent-border);
+      overflow: visible;
+    }
+
+    body.is-editing .canvas-shell.active-sheet {
+      border: 2px solid var(--accent);
+    }
+
+    .canvas-stage {
+      width: 960px;
+      position: relative;
+      transform-origin: top left;
+      background-color: var(--bg);
+      overflow: hidden;
+      border-radius: 16px;
+    }
+
+    body.is-editing .canvas-stage {
+      overflow: visible;
+    }
+
+    body.animate-tabs .sheets-stack.tab-enter {
+      animation: tabPop 250ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes tabPop {
+      from { opacity: 0; translate: 0 10px; }
+      to { opacity: 1; translate: 0 0; }
+    }
+
+    body.is-editing .canvas-stage.show-grid {
+      background-image:
+        linear-gradient(to right, var(--canvas-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--canvas-grid) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    .dot-bg {
+      background-image: radial-gradient(var(--canvas-grid) 1.2px, transparent 1.2px);
+      background-size: 22px 22px;
+    }
+
+    .add-sheet-btn {
+      width: 100%;
+      max-width: 960px;
+      appearance: none;
+      border: 2px dashed var(--accent-border);
+      background: var(--accent-tint);
+      color: var(--accent);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 14px 18px;
+      border-radius: 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 150ms ease;
+    }
+
+    .add-sheet-btn:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    /* ===== Freeform Canvas Elements ===== */
+    .cv-el {
+      position: absolute;
+      box-sizing: border-box;
+      user-select: text;
+      transition: box-shadow 180ms ease, border-color 180ms ease, translate 180ms ease;
+    }
+
+    body:not(.is-editing) .cv-el.has-hover:hover {
+      box-shadow: var(--shadow-md);
+      translate: 0 -2px;
+    }
+
+    body.is-editing .cv-el {
+      cursor: move;
+      user-select: none;
+    }
+
+    body.is-editing .cv-el:hover {
+      outline: 1.5px dashed var(--accent-border);
+      outline-offset: 2px;
+    }
+
+    body.is-editing .cv-el.selected {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    body.is-editing .cv-el.single-selected {
+      z-index: 9999 !important;
+    }
+
+    .group-frame {
+      position: absolute;
+      pointer-events: none;
+      border: 2px dashed var(--accent);
+      border-radius: 10px;
+      z-index: 10001;
+      background: rgba(29, 78, 216, 0.03);
+    }
+
+    .group-frame-tag {
+      position: absolute;
+      top: -22px;
+      left: 0;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: var(--on-accent);
+      white-space: nowrap;
+    }
+
+    .cv-inner {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-radius: inherit;
+    }
+
+    .preset-transparent { background: transparent; border: 1px solid transparent; }
+    .preset-card { background: var(--bg); border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
+    .preset-tint { background: var(--accent-tint); border: 1px solid var(--accent-border); box-shadow: var(--shadow-sm); }
+    .preset-soft { background: var(--accent-soft); border: 1px solid var(--accent-border); }
+    .preset-accent { background: var(--accent); border: 1px solid var(--accent); color: var(--on-accent); box-shadow: var(--shadow-sm); }
+    .preset-outline { background: var(--bg); border: 1.5px solid var(--accent); color: var(--accent); }
+
+    .cv-text-content {
+      width: 100%;
+      height: 100%;
+      padding: 6px 10px;
+      white-space: pre-wrap;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+      line-height: 1.55;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .cv-img-wrap {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      border-radius: inherit;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-tint);
+    }
+
+    .cv-img-wrap img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      pointer-events: none;
+    }
+
+    body:not(.is-editing) .cv-el[data-clickable="true"],
+    body:not(.is-editing) .cv-el.has-lightbox {
+      cursor: pointer;
+    }
+
+    .cv-img-fallback {
+      text-align: center;
+      padding: 12px;
+      color: var(--ink-muted);
+      font-size: 13px;
+      font-family: "Source Code Pro", monospace;
+      word-break: break-all;
+    }
+
+    .resize-handle {
+      display: none;
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      background: var(--bg);
+      border: 2.5px solid var(--accent);
+      border-radius: 50%;
+      z-index: 10000;
+    }
+
+    body.is-editing .cv-el.single-selected .resize-handle { display: block; }
+    .resize-se { right: -7px; bottom: -7px; cursor: nwse-resize; }
+    .resize-e { right: -7px; top: 50%; transform: translateY(-50%); cursor: ew-resize; }
+    .resize-s { bottom: -7px; left: 50%; transform: translateX(-50%); cursor: ns-resize; }
+
+    /* ===== Inspector Drawer ===== */
+    .inspector-card {
+      width: 100%;
+      max-width: 960px;
+      background: var(--bg);
+      border: 1px solid var(--accent-border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .inspector-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .inspector-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .field.span-full { grid-column: 1 / -1; }
+
+    .field label {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .field input, .field select, .field textarea {
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      width: 100%;
+    }
+
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: 2px solid var(--accent-border);
+      border-color: var(--accent);
+    }
+
+    /* ===== Footer ===== */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: var(--accent-tint);
+      padding: 16px;
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* ===== Modals ===== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.58);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 500px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tab-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--accent-tint);
+    }
+
+    .tab-row input {
+      flex: 1;
+      min-width: 100px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 6px 9px;
+    }
+
+    .lightbox-img {
+      max-width: 92vw;
+      max-height: 84vh;
+      border-radius: 12px;
+      background: var(--bg);
+      padding: 4px;
+      object-fit: contain;
+      box-shadow: var(--shadow-md);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--ink);
+      color: var(--bg);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 500;
+      box-shadow: var(--shadow-md);
+      z-index: 200;
+      pointer-events: none;
+    }
+
+    .hint-note {
+      width: 100%;
+      max-width: 960px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    /* ===== Smart Auto-Builder Studio Modal ===== */
+    .gen-modal-card {
+      width: 100%;
+      max-width: 1040px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .gen-grid {
+      display: grid;
+      grid-template-columns: minmax(290px, 380px) 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .gen-grid { grid-template-columns: 1fr; }
+    }
+
+    .gen-form-col {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .gen-preview-col {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .gen-preview-shell {
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 1.5px solid var(--accent-border);
+      background: var(--bg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .gen-preview-stage {
+      width: 960px;
+      position: relative;
+      transform-origin: top left;
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    .gen-thumb-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .gen-thumb {
+      position: relative;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      background: var(--accent-tint);
+    }
+
+    .gen-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gen-thumb-bar {
+      position: absolute;
+      left: 4px;
+      right: 4px;
+      bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+      gap: 4px;
+    }
+
+    .gen-thumb-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: 6px;
+      padding: 2px 6px;
+      cursor: pointer;
+    }
+
+    .gen-thumb-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body data-theme="dark" class="animate-tabs">
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" id="brand-link" class="brand">
+        <span class="brand-icon" aria-hidden="true">🎓</span>
+        <span id="brand-title-text">Portfolio โควต้า</span>
+      </a>
+
+      <nav id="desktop-nav" class="desktop-nav" aria-label="เมนูหลัก"></nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle-btn" type="button" class="icon-btn" title="สลับโหมดสี ขาว–น้ำเงิน / ดำ–ฟ้า">
+          <span id="theme-icon" aria-hidden="true">☀️</span>
+          <span id="theme-text" class="btn-label-hide-sm">โหมดสว่าง</span>
+        </button>
+
+        
+
+        <button id="mobile-menu-btn" type="button" class="icon-btn mobile-menu-btn" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" hidden="" aria-label="เมนูมือถือ"></nav>
+  </header>
+
+  <!-- Editor Toolbar -->
+  
+
+  <!-- Main Multi-Sheet Workspace -->
+  <main class="main-area">
+    <div id="sheets-stack" class="sheets-stack tab-enter"></div>
+
+    
+
+    
+
+    <!-- Selected Element Inspector Panel -->
+    
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span id="footer-text">แฟ้มสะสมผลงานวิชาการ — นายวิล์ดาน สมอทอง (ปวช.2 เทคนิคคอมพิวเตอร์ • วิทยาลัยเทคนิคยะลา)</span>
+      <a href="#home" id="footer-home-link" class="footer-link">กลับหน้าแรก</a>
+    </div>
+  </footer>
+
+  <!-- Hidden reusable file input -->
+  
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-backdrop" hidden="" role="dialog" aria-modal="true" aria-label="ดูรูปภาพขนาดใหญ่">
+    <button id="lightbox-close-btn" type="button" class="icon-btn" style="position:absolute; top:16px; right:16px; background:var(--bg);" aria-label="ปิดรูปภาพ">✕</button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- Add Image Modal -->
+  
+
+  <!-- Manage Tabs Modal -->
+  
+
+  <!-- Site Header / Footer Text Modal -->
+  
+
+  <!-- Smart Auto-Builder Studio Modal (Live Preview + Edit Before Insert) -->
+  
+  
+
+  <div id="toast" class="toast" hidden="">สร้างและวางหน้าใหม่เรียบร้อย — แก้ไข/ลากวางต่อได้เลย!</div>
+
+  <!-- Embedded Portfolio Data -->
+  <script id="portfolio-data" type="application/json">
+{
+  "theme": "dark",
+  "globalFont": "IBM Plex Sans Thai",
+  "brandTitle": "Portfolio โควต้า",
+  "footerText": "แฟ้มสะสมผลงานวิชาการ — นายวิล์ดาน สมอทอง (ปวช.2 เทคนิคคอมพิวเตอร์ • วิทยาลัยเทคนิคยะลา)",
+  "pages": [
+    {
+      "id": "home",
+      "label": "หน้าแรก",
+      "sheets": [
+        {
+          "id": "home-s1",
+          "height": 626,
+          "elements": [
+            {
+              "id": "h-bg",
+              "type": "box",
+              "x": 24,
+              "y": 24,
+              "w": 912,
+              "h": 436,
+              "z": 1,
+              "preset": "tint",
+              "radius": 24,
+              "dotBg": true,
+              "text": ""
+            },
+            {
+              "id": "h-photo-frame",
+              "type": "box",
+              "x": 58,
+              "y": 56,
+              "w": 244,
+              "h": 304,
+              "z": 2,
+              "preset": "card",
+              "radius": 20,
+              "text": ""
+            },
+            {
+              "id": "h-photo",
+              "type": "image",
+              "x": 66,
+              "y": 72,
+              "w": 228,
+              "h": 288,
+              "z": 3,
+              "src": "assets/profile.png",
+              "alt": "ภาพถ่ายหน้าตรง นายวิล์ดาน สมอทอง",
+              "fit": "cover",
+              "objPos": "top center",
+              "radius": 14,
+              "preset": "tint"
+            },
+            {
+              "id": "h-badge",
+              "type": "text",
+              "x": 336,
+              "y": 72,
+              "w": 398,
+              "h": 40,
+              "z": 4,
+              "text": "✓ แฟ้มสะสมผลงานสำหรับการสอบสัมภาษณ์รอบโควต้า",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "accent",
+              "preset": "card",
+              "radius": 999
+            },
+            {
+              "id": "h-name",
+              "type": "text",
+              "x": 336,
+              "y": 124,
+              "w": 560,
+              "h": 68,
+              "z": 5,
+              "text": "นายวิล์ดาน สมอทอง",
+              "fontSize": 44,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "h-sub",
+              "type": "text",
+              "x": 336,
+              "y": 192,
+              "w": 560,
+              "h": 42,
+              "z": 6,
+              "text": "ปวช.2 สาขาเทคนิคคอมพิวเตอร์ • วิทยาลัยเทคนิคยะลา",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "align": "left",
+              "color": "soft",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "h-goal",
+              "type": "text",
+              "x": 336,
+              "y": 238,
+              "w": 560,
+              "h": 112,
+              "z": 7,
+              "text": "กำลังยื่นโควต้า สาขาวิชาวิศวกรรมสารสนเทศและเครือข่าย (INET)\nเพื่อนำประสบการณ์ด้านระบบเครือข่าย การติดตั้งและช่วยงานด้านเทคนิคภาคสนาม\nรวมถึงการทำโปรเจกต์จริงไปต่อยอดในระดับที่สูงขึ้น",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "align": "left",
+              "color": "soft",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "h-cta1",
+              "type": "text",
+              "x": 336,
+              "y": 362,
+              "w": 196,
+              "h": 50,
+              "z": 8,
+              "text": "📂 ดูผลงานเด่น",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "on-accent",
+              "preset": "accent",
+              "radius": 12,
+              "link": "tab:projects",
+              "hover": true
+            },
+            {
+              "id": "h-cta2",
+              "type": "text",
+              "x": 548,
+              "y": 362,
+              "w": 224,
+              "h": 50,
+              "z": 9,
+              "text": "✉️ ติดต่อเพื่อสัมภาษณ์",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "accent",
+              "preset": "outline",
+              "radius": 12,
+              "link": "tab:contact",
+              "hover": true
+            },
+            {
+              "id": "h-s1",
+              "type": "text",
+              "x": 24,
+              "y": 484,
+              "w": 288,
+              "h": 114,
+              "z": 10,
+              "text": "3.73\nเกรดเฉลี่ยสะสม (GPAX)",
+              "fontSize": 26,
+              "fontWeight": "700",
+              "align": "center",
+              "color": "accent",
+              "preset": "card",
+              "radius": 16,
+              "link": "tab:about",
+              "hover": true
+            },
+            {
+              "id": "h-s2",
+              "type": "text",
+              "x": 336,
+              "y": 484,
+              "w": 288,
+              "h": 114,
+              "z": 11,
+              "text": "2 ผลงานเด่น\nเตียงเวรเปล V.2 & เครื่องขยะ AI",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "align": "center",
+              "color": "ink",
+              "preset": "card",
+              "radius": 16,
+              "link": "tab:projects",
+              "hover": true
+            },
+            {
+              "id": "h-s3",
+              "type": "text",
+              "x": 648,
+              "y": 484,
+              "w": 288,
+              "h": 114,
+              "z": 12,
+              "text": "ระดับชาติ\nCoding Thailand 2026 (depa)",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "align": "center",
+              "color": "ink",
+              "preset": "card",
+              "radius": 16,
+              "link": "tab:activities",
+              "hover": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "label": "ข้อมูลวิชาการ",
+      "sheets": [
+        {
+          "id": "about-s1",
+          "height": 576,
+          "elements": [
+            {
+              "id": "a-pill",
+              "type": "text",
+              "x": 24,
+              "y": 28,
+              "w": 216,
+              "h": 34,
+              "z": 1,
+              "text": "01 / ACADEMIC PROFILE",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 999
+            },
+            {
+              "id": "a-title",
+              "type": "text",
+              "x": 24,
+              "y": 70,
+              "w": 680,
+              "h": 50,
+              "z": 2,
+              "text": "ประวัติส่วนตัวและข้อมูลวิชาการ",
+              "fontSize": 32,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "a-bio-card",
+              "type": "box",
+              "x": 24,
+              "y": 140,
+              "w": 524,
+              "h": 396,
+              "z": 3,
+              "preset": "tint",
+              "radius": 20,
+              "text": ""
+            },
+            {
+              "id": "a-bio-h",
+              "type": "text",
+              "x": 48,
+              "y": 166,
+              "w": 476,
+              "h": 44,
+              "z": 4,
+              "text": "ประวัติย่อและความตั้งใจ",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "accent",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "a-bio-p",
+              "type": "text",
+              "x": 48,
+              "y": 216,
+              "w": 476,
+              "h": 292,
+              "z": 5,
+              "text": "นักศึกษาระดับ ปวช.2 สาขาเทคนิคคอมพิวเตอร์ วิทยาลัยเทคนิคยะลา ที่ชอบเรียนรู้จากการลงมือปฏิบัติจริง\n\nมีประสบการณ์ช่วยงานกิจกรรมของวิทยาลัยด้านเทคนิค ทั้งการทำสาย LAN ช่วยทำสายไฟเบอร์ออปติก ติดตั้งจอ LED และช่วยควบคุมหน้าจอ OBS รวมถึงร่วมพัฒนาสิ่งประดิษฐ์และโปรเจกต์เป็นทีม\n\nตั้งใจศึกษาต่อสาขาวิชาวิศวกรรมสารสนเทศและเครือข่าย (INET) เพื่อพัฒนาทักษะด้านเครือข่ายและระบบสารสนเทศให้เชี่ยวชาญยิ่งขึ้น",
+              "fontSize": 17,
+              "fontWeight": "400",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "a-stat-card",
+              "type": "box",
+              "x": 576,
+              "y": 140,
+              "w": 360,
+              "h": 396,
+              "z": 6,
+              "preset": "card",
+              "radius": 20,
+              "text": ""
+            },
+            {
+              "id": "a-gpax",
+              "type": "text",
+              "x": 602,
+              "y": 174,
+              "w": 308,
+              "h": 92,
+              "z": 7,
+              "text": "เกรดเฉลี่ยสะสม (GPAX)\n3.73",
+              "fontSize": 26,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 14
+            },
+            {
+              "id": "a-subj",
+              "type": "text",
+              "x": 602,
+              "y": 276,
+              "w": 308,
+              "h": 76,
+              "z": 8,
+              "text": "รายวิชาที่โดดเด่น / สนใจเป็นพิเศษ\nระบบเครือข่ายคอมพิวเตอร์",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "a-str",
+              "type": "text",
+              "x": 602,
+              "y": 366,
+              "w": 308,
+              "h": 140,
+              "z": 9,
+              "text": "จุดแข็งที่เกี่ยวกับสาขา\nผ่านงานภาคสนามจริงด้านสาย LAN, ช่วยทำสายไฟเบอร์ออปติก, งานเทคนิคกิจกรรม (LED/OBS) และแก้ปัญหาเฉพาะหน้าได้ดี",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "align": "left",
+              "color": "soft",
+              "preset": "transparent",
+              "radius": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "label": "ทักษะ",
+      "sheets": [
+        {
+          "id": "skills-s1",
+          "height": 592,
+          "elements": [
+            {
+              "id": "s-pill",
+              "type": "text",
+              "x": 24,
+              "y": 28,
+              "w": 196,
+              "h": 34,
+              "z": 1,
+              "text": "02 / SKILLS & TOOLS",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 999
+            },
+            {
+              "id": "s-title",
+              "type": "text",
+              "x": 24,
+              "y": 70,
+              "w": 680,
+              "h": 50,
+              "z": 2,
+              "text": "ทักษะและเครื่องมือที่ใช้",
+              "fontSize": 32,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "s-hard-bg",
+              "type": "box",
+              "x": 24,
+              "y": 140,
+              "w": 452,
+              "h": 412,
+              "z": 3,
+              "preset": "card",
+              "radius": 20,
+              "text": ""
+            },
+            {
+              "id": "s-hard-h",
+              "type": "text",
+              "x": 48,
+              "y": 164,
+              "w": 404,
+              "h": 64,
+              "z": 4,
+              "text": "Hard Skills\nระดับ: พื้นฐาน / ใช้งานได้ดี / เคยทำโปรเจกต์จริง",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "align": "left",
+              "color": "accent",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "s-h1",
+              "type": "text",
+              "x": 48,
+              "y": 246,
+              "w": 260,
+              "h": 52,
+              "z": 5,
+              "text": "ระบบเครือข่ายคอมพิวเตอร์",
+              "fontSize": 17,
+              "fontWeight": "500",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "s-h1b",
+              "type": "text",
+              "x": 314,
+              "y": 254,
+              "w": 140,
+              "h": 36,
+              "z": 6,
+              "text": "เคยทำโปรเจกต์จริง",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 999
+            },
+            {
+              "id": "s-h2",
+              "type": "text",
+              "x": 48,
+              "y": 314,
+              "w": 260,
+              "h": 56,
+              "z": 7,
+              "text": "การทำสาย LAN (Uplink / Patch Cord)",
+              "fontSize": 16,
+              "fontWeight": "500",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "s-h2b",
+              "type": "text",
+              "x": 314,
+              "y": 324,
+              "w": 140,
+              "h": 36,
+              "z": 8,
+              "text": "ใช้งานได้ดี",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 999
+            },
+            {
+              "id": "s-h3",
+              "type": "text",
+              "x": 48,
+              "y": 384,
+              "w": 260,
+              "h": 56,
+              "z": 9,
+              "text": "งานสายไฟเบอร์ออปติก (ช่วยทำในกิจกรรม)",
+              "fontSize": 16,
+              "fontWeight": "500",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "s-h3b",
+              "type": "text",
+              "x": 314,
+              "y": 394,
+              "w": 140,
+              "h": 36,
+              "z": 10,
+              "text": "พื้นฐาน",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "ink",
+              "preset": "card",
+              "radius": 999
+            },
+            {
+              "id": "s-h4",
+              "type": "text",
+              "x": 48,
+              "y": 454,
+              "w": 260,
+              "h": 56,
+              "z": 11,
+              "text": "ติดตั้งจอ LED และช่วยควบคุม OBS",
+              "fontSize": 16,
+              "fontWeight": "500",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "s-h4b",
+              "type": "text",
+              "x": 314,
+              "y": 464,
+              "w": 140,
+              "h": 36,
+              "z": 12,
+              "text": "ใช้งานได้ดี",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 999
+            },
+            {
+              "id": "s-soft-bg",
+              "type": "box",
+              "x": 500,
+              "y": 140,
+              "w": 436,
+              "h": 412,
+              "z": 13,
+              "preset": "tint",
+              "radius": 20,
+              "text": ""
+            },
+            {
+              "id": "s-soft-h",
+              "type": "text",
+              "x": 524,
+              "y": 164,
+              "w": 388,
+              "h": 64,
+              "z": 14,
+              "text": "Soft Skills\nทักษะการทำงานร่วมกับผู้อื่นและการเรียนรู้",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "align": "left",
+              "color": "accent",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "s-soft-list",
+              "type": "text",
+              "x": 524,
+              "y": 240,
+              "w": 388,
+              "h": 288,
+              "z": 15,
+              "text": "✓ การทำงานเป็นทีม (ร่วมงานในทีมโปรเจกต์และงานกิจกรรมวิทยาลัย)\n\n✓ การแก้ปัญหาและแก้ไขสถานการณ์เฉพาะหน้าได้ดี\n\n✓ การเรียนรู้เร็ว พร้อมฝึกทักษะใหม่จากการลงมือทำจริง\n\n✓ การนำเสนอผลงาน (Presentation) และจัดทำเอกสารประกอบ",
+              "fontSize": 16.5,
+              "fontWeight": "400",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "ผลงาน",
+      "sheets": [
+        {
+          "id": "projects-s1",
+          "height": 824,
+          "elements": [
+            {
+              "id": "p-pill",
+              "type": "text",
+              "x": 24,
+              "y": 28,
+              "w": 176,
+              "h": 34,
+              "z": 1,
+              "text": "03 / PORTFOLIO",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 999
+            },
+            {
+              "id": "p-title",
+              "type": "text",
+              "x": 24,
+              "y": 70,
+              "w": 680,
+              "h": 50,
+              "z": 2,
+              "text": "ผลงานเด่น (Projects)",
+              "fontSize": 32,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "p1-card",
+              "type": "box",
+              "x": 24,
+              "y": 140,
+              "w": 442,
+              "h": 648,
+              "z": 3,
+              "preset": "card",
+              "radius": 20,
+              "hover": true,
+              "text": ""
+            },
+            {
+              "id": "p1-img",
+              "type": "image",
+              "x": 24,
+              "y": 140,
+              "w": 442,
+              "h": 244,
+              "z": 4,
+              "src": "assets/project-1.jpg",
+              "alt": "เตียงเวรเปลวัดสัญญาณชีพอัจฉริยะ V.2",
+              "fit": "cover",
+              "radius": 18,
+              "preset": "tint"
+            },
+            {
+              "id": "p1-h",
+              "type": "text",
+              "x": 44,
+              "y": 398,
+              "w": 402,
+              "h": 68,
+              "z": 5,
+              "text": "เตียงเวรเปลวัดสัญญาณชีพอัจฉริยะ V.2\n(Smart Vital Sign Stretcher V.2)",
+              "fontSize": 18,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "p1-desc",
+              "type": "text",
+              "x": 44,
+              "y": 468,
+              "w": 402,
+              "h": 300,
+              "z": 6,
+              "text": "งานกลุ่ม 10 คน ประกวดสิ่งประดิษฐ์ \"สุดยอดนวัตกรรมอาชีวศึกษา\" วท.ยะลา วัดสัญญาณชีพ 6 รายการ แสดงผลเรียลไทม์บนจอทัชสกรีน 7 นิ้ว\n\n• บทบาท: สมาชิกทีม 10 คน — นำเสนองาน จัดทำเอกสาร และช่วยงานด้านฮาร์ดแวร์บางส่วน\n• เครื่องมือ: Raspberry Pi 5, ESP32, จอทัชสกรีน 7 นิ้ว, เซนเซอร์ 5 ระบบ (Ultrasonic, Load Cell, DS18B20, ชีพจร/SpO2, ความดัน)\n• ผลลัพธ์: ผ่านการรับรอง \"ใช้งานได้ดี\" ครบ 6 รายการ จากเทศบาลนครยะลา (คลาดเคลื่อนไม่เกิน ±3%, พึงพอใจเฉลี่ย 4.20/5)",
+              "fontSize": 14.5,
+              "fontWeight": "400",
+              "align": "left",
+              "color": "soft",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "p2-card",
+              "type": "box",
+              "x": 494,
+              "y": 140,
+              "w": 442,
+              "h": 648,
+              "z": 7,
+              "preset": "card",
+              "radius": 20,
+              "hover": true,
+              "text": ""
+            },
+            {
+              "id": "p2-img",
+              "type": "image",
+              "x": 494,
+              "y": 140,
+              "w": 442,
+              "h": 244,
+              "z": 8,
+              "src": "assets/project-2.jpg",
+              "alt": "เครื่องขยะอัตโนมัติ (AI)",
+              "fit": "cover",
+              "radius": 18,
+              "preset": "tint"
+            },
+            {
+              "id": "p2-h",
+              "type": "text",
+              "x": 514,
+              "y": 398,
+              "w": 402,
+              "h": 48,
+              "z": 9,
+              "text": "เครื่องขยะอัตโนมัติ (AI)",
+              "fontSize": 19,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "p2-desc",
+              "type": "text",
+              "x": 514,
+              "y": 452,
+              "w": 402,
+              "h": 312,
+              "z": 10,
+              "text": "ระบบคัดแยกขยะอัตโนมัติด้วย AI (Computer Vision) จำแนกได้ 4 ประเภท (พลาสติก, กระดาษ, แก้ว, โลหะ) พร้อมระบบจัดการฉากหลัง (Empty) ลดการอ่านค่ากรวยเปล่าผิดพลาด\n\n• บทบาท: สมาชิกทีม — ร่วมนำเสนอผลงาน จัดทำเอกสาร และช่วยงานด้านฮาร์ดแวร์บางส่วน\n• เครื่องมือ: Raspberry Pi 5, Python, TensorFlow/Keras (MobileNetV2), OpenCV, Google Teachable Machine, Roboflow / Kaggle Datasets\n• ผลลัพธ์: ได้ต้นแบบที่ประมวลผลภาพและแสดงผลประเภทขยะบนหน้าจอแบบเรียลไทม์",
+              "fontSize": 14.5,
+              "fontWeight": "400",
+              "align": "left",
+              "color": "soft",
+              "preset": "transparent",
+              "radius": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "label": "กิจกรรม",
+      "sheets": [
+        {
+          "id": "activities-s1",
+          "height": 804,
+          "elements": [
+            {
+              "id": "ac-pill",
+              "type": "text",
+              "x": 24,
+              "y": 28,
+              "w": 246,
+              "h": 34,
+              "z": 1,
+              "text": "04 / ACTIVITIES & CERTIFICATES",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 999
+            },
+            {
+              "id": "ac-title",
+              "type": "text",
+              "x": 24,
+              "y": 70,
+              "w": 680,
+              "h": 50,
+              "z": 2,
+              "text": "กิจกรรมและเกียรติบัตร",
+              "fontSize": 32,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "ac-cert-bg",
+              "type": "box",
+              "x": 24,
+              "y": 140,
+              "w": 912,
+              "h": 298,
+              "z": 3,
+              "preset": "card",
+              "radius": 20,
+              "hover": true,
+              "text": ""
+            },
+            {
+              "id": "ac-cert-img",
+              "type": "image",
+              "x": 40,
+              "y": 162,
+              "w": 340,
+              "h": 254,
+              "z": 4,
+              "src": "assets/cert-coding-thailand-2026.jpg",
+              "alt": "เกียรติบัตร National Coding & AI Competition โครงการ Coding Thailand 2026",
+              "fit": "contain",
+              "radius": 12,
+              "preset": "tint"
+            },
+            {
+              "id": "ac-cert-badge",
+              "type": "text",
+              "x": 408,
+              "y": 166,
+              "w": 258,
+              "h": 36,
+              "z": 5,
+              "text": "🏅 21–23 สิงหาคม 2569 • depa",
+              "fontSize": 13.5,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 999
+            },
+            {
+              "id": "ac-cert-h",
+              "type": "text",
+              "x": 408,
+              "y": 212,
+              "w": 496,
+              "h": 76,
+              "z": 6,
+              "text": "National Coding & AI Competition\n(Coding Thailand 2026)",
+              "fontSize": 22,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "ac-cert-p",
+              "type": "text",
+              "x": 408,
+              "y": 292,
+              "w": 496,
+              "h": 122,
+              "z": 7,
+              "text": "เกียรติบัตรเข้าร่วมอบรมและแข่งขันกิจกรรม National Coding & AI Competition ภายใต้โครงการ Coding Thailand 2026 : AI Inspires the Future (21–23 สิงหาคม 2569) โดยสำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)",
+              "fontSize": 16,
+              "fontWeight": "400",
+              "align": "left",
+              "color": "soft",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "ac-vol-bg",
+              "type": "box",
+              "x": 18,
+              "y": 472,
+              "w": 912,
+              "h": 184,
+              "z": 8,
+              "preset": "tint",
+              "radius": 20,
+              "text": ""
+            },
+            {
+              "id": "ac-vol-h",
+              "type": "text",
+              "x": 52,
+              "y": 486,
+              "w": 856,
+              "h": 44,
+              "z": 9,
+              "text": "กิจกรรมสนับสนุนงานเทคนิคและเครือข่ายภายในวิทยาลัย",
+              "fontSize": 21,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "accent",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "ac-vol-p",
+              "type": "text",
+              "x": 52,
+              "y": 534,
+              "w": 856,
+              "h": 88,
+              "z": 10,
+              "text": "✓ ช่วยติดตั้งจอ LED และควบคุมหน้าจอโปรแกรม OBS ในงานกิจกรรมต่างๆ ของวิทยาลัย\n✓ จัดทำสาย LAN และช่วยงานเดิน/ทำสายไฟเบอร์ออปติกสำหรับรองรับระบบเครือข่ายในงานกิจกรรม",
+              "fontSize": 16.5,
+              "fontWeight": "400",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "ติดต่อ",
+      "sheets": [
+        {
+          "id": "contact-s1",
+          "height": 420,
+          "elements": [
+            {
+              "id": "c-pill",
+              "type": "text",
+              "x": 24,
+              "y": 28,
+              "w": 164,
+              "h": 34,
+              "z": 1,
+              "text": "05 / CONTACT",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 999
+            },
+            {
+              "id": "c-title",
+              "type": "text",
+              "x": 24,
+              "y": 70,
+              "w": 680,
+              "h": 50,
+              "z": 2,
+              "text": "ข้อมูลติดต่อ",
+              "fontSize": 32,
+              "fontWeight": "700",
+              "align": "left",
+              "color": "ink",
+              "preset": "transparent",
+              "radius": 8
+            },
+            {
+              "id": "c-mail",
+              "type": "text",
+              "x": 24,
+              "y": 152,
+              "w": 442,
+              "h": 132,
+              "z": 3,
+              "text": "✉️ อีเมล (Email)\nWildan.Art777@gmail.com",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "ink",
+              "preset": "card",
+              "radius": 20,
+              "link": "mailto:Wildan.Art777@gmail.com",
+              "hover": true
+            },
+            {
+              "id": "c-phone",
+              "type": "text",
+              "x": 494,
+              "y": 152,
+              "w": 442,
+              "h": 132,
+              "z": 4,
+              "text": "📞 เบอร์โทรศัพท์ (Phone)\n091-199-4243",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "align": "center",
+              "color": "ink",
+              "preset": "tint",
+              "radius": 20,
+              "link": "tel:0911994243",
+              "hover": true
+            },
+            {
+              "id": "c-note",
+              "type": "text",
+              "x": 24,
+              "y": 310,
+              "w": 912,
+              "h": 56,
+              "z": 5,
+              "text": "พร้อมรับการติดต่อสอบถามและสัมภาษณ์รอบโควต้า สาขาวิชาวิศวกรรมสารสนเทศและเครือข่าย (INET)",
+              "fontSize": 16,
+              "fontWeight": "500",
+              "align": "center",
+              "color": "accent",
+              "preset": "soft",
+              "radius": 14
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <script>
+    (function () {
+      const CANVAS_WIDTH = 960;
+      const STORAGE_KEY = 'wildan_canva_portfolio_v2';
+      const READ_ONLY = (document.querySelector('meta[name="portfolio-readonly"]')?.getAttribute('content') || 'false') === 'true';
+
+      function readEmbeddedState() {
+        return JSON.parse(document.getElementById('portfolio-data').textContent);
+      }
+
+      const EMBEDDED_DEFAULT = readEmbeddedState();
+
+      function deepClone(obj) {
+        return JSON.parse(JSON.stringify(obj));
+      }
+
+      function normalizeState(raw) {
+        const s = deepClone(raw || EMBEDDED_DEFAULT);
+        if (!s.brandTitle) s.brandTitle = 'Portfolio โควต้า';
+        if (!s.footerText) s.footerText = EMBEDDED_DEFAULT.footerText;
+        if (!Array.isArray(s.pages) || s.pages.length === 0) return deepClone(EMBEDDED_DEFAULT);
+        s.pages.forEach(function (page) {
+          if (!Array.isArray(page.sheets)) {
+            page.sheets = [{
+              id: page.id + '-s1',
+              height: page.height || 560,
+              elements: Array.isArray(page.elements) ? page.elements : []
+            }];
+            delete page.elements;
+            delete page.height;
+          }
+          if (page.sheets.length === 0) {
+            page.sheets.push({ id: page.id + '-s1', height: 520, elements: [] });
+          }
+        });
+        return s;
+      }
+
+      function loadState() {
+        if (READ_ONLY) return normalizeState(EMBEDDED_DEFAULT);
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('wildan_canva_portfolio_v1');
+          if (!raw) return normalizeState(EMBEDDED_DEFAULT);
+          return normalizeState(JSON.parse(raw));
+        } catch (err) {
+          return normalizeState(EMBEDDED_DEFAULT);
+        }
+      }
+
+      function persistState() {
+        if (READ_ONLY) return true;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+          return true;
+        } catch (err) {
+          showToast('พื้นที่เบราว์เซอร์เต็ม — ลองลดขนาดหรือจำนวนรูปที่อัปโหลด');
+          return false;
+        }
+      }
+
+      let state = loadState();
+      let activeTabId = window.location.hash.replace('#', '') || state.pages[0].id;
+      if (!state.pages.some(function (p) { return p.id === activeTabId; })) activeTabId = state.pages[0].id;
+
+      let activeSheetId = state.pages.find(function (p) { return p.id === activeTabId; }).sheets[0].id;
+      let isEditing = false;
+      let snapToGrid = true;
+      let selectedIds = [];
+      let currentScale = 1;
+      let pendingFileAction = null;
+
+      // DOM Refs
+      const brandLink = document.getElementById('brand-link');
+      const brandTitleText = document.getElementById('brand-title-text');
+      const footerTextEl = document.getElementById('footer-text');
+      const footerHomeLink = document.getElementById('footer-home-link');
+      const desktopNav = document.getElementById('desktop-nav');
+      const mobileNav = document.getElementById('mobile-nav');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const themeToggleBtn = document.getElementById('theme-toggle-btn');
+      const themeIcon = document.getElementById('theme-icon');
+      const themeText = document.getElementById('theme-text');
+      const editToggleBtn = document.getElementById('edit-toggle-btn');
+      const editIcon = document.getElementById('edit-icon');
+      const editText = document.getElementById('edit-text');
+      const editorBar = document.getElementById('editor-bar');
+      const editorHint = document.getElementById('editor-hint');
+      const globalFontSelect = document.getElementById('global-font-select');
+      const snapToggleBtn = document.getElementById('snap-toggle-btn');
+
+      const sheetsStack = document.getElementById('sheets-stack');
+      const addBlankSheetBtn = document.getElementById('add-blank-sheet-btn');
+      const inspector = document.getElementById('inspector-drawer');
+      const inspectorTitle = document.getElementById('inspector-title');
+      const inspectorGridFields = document.getElementById('inspector-grid-fields');
+      const multiSelectInfo = document.getElementById('multi-select-info');
+      const groupBtn = document.getElementById('group-btn');
+      const ungroupBtn = document.getElementById('ungroup-btn');
+      const hiddenFileInput = document.getElementById('hidden-file-input');
+
+      const addImageModal = document.getElementById('add-image-modal');
+      const modalImgPath = document.getElementById('modal-img-path');
+      const manageTabsModal = document.getElementById('manage-tabs-modal');
+      const tabsListEl = document.getElementById('tabs-list');
+      const newTabNameInput = document.getElementById('new-tab-name');
+      const siteMetaModal = document.getElementById('site-meta-modal');
+      const metaBrandInput = document.getElementById('meta-brand-input');
+      const metaFooterInput = document.getElementById('meta-footer-input');
+      const lightboxModal = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const smartGenModal = document.getElementById('smart-gen-modal');
+      const genFileInput = document.getElementById('gen-file-input');
+      const genBadge = document.getElementById('gen-badge');
+      const genTitle = document.getElementById('gen-title');
+      const genBody = document.getElementById('gen-body');
+      const genMeta = document.getElementById('gen-meta');
+      const genImgPathInput = document.getElementById('gen-img-path-input');
+      const genThumbs = document.getElementById('gen-thumbs');
+      const genLayout = document.getElementById('gen-layout');
+      const genStyle = document.getElementById('gen-style');
+      const genDest = document.getElementById('gen-dest');
+      const genAutoGroup = document.getElementById('gen-auto-group');
+      const genPreviewShell = document.getElementById('gen-preview-shell');
+      const genPreviewStage = document.getElementById('gen-preview-stage');
+      const genPreviewInfo = document.getElementById('gen-preview-info');
+      let genImages = [];
+
+      const toastEl = document.getElementById('toast');
+
+      // Inspector refs
+      const inspTextWrap = document.getElementById('insp-text-wrap');
+      const inspText = document.getElementById('insp-text');
+      const inspImageWrap = document.getElementById('insp-image-wrap');
+      const inspImgPath = document.getElementById('insp-img-path');
+      const inspFontWrap = document.getElementById('insp-font-wrap');
+      const inspFont = document.getElementById('insp-font');
+      const inspSizeWrap = document.getElementById('insp-size-wrap');
+      const inspSize = document.getElementById('insp-size');
+      const inspWeightWrap = document.getElementById('insp-weight-wrap');
+      const inspWeight = document.getElementById('insp-weight');
+      const inspAlignWrap = document.getElementById('insp-align-wrap');
+      const inspAlign = document.getElementById('insp-align');
+      const inspFitWrap = document.getElementById('insp-fit-wrap');
+      const inspFit = document.getElementById('insp-fit');
+      const inspPreset = document.getElementById('insp-preset');
+      const inspRadius = document.getElementById('insp-radius');
+      const inspTextColor = document.getElementById('insp-text-color');
+      const inspLink = document.getElementById('insp-link');
+      const inspCustomUrlWrap = document.getElementById('insp-custom-url-wrap');
+      const inspCustomUrl = document.getElementById('insp-custom-url');
+      const inspX = document.getElementById('insp-x');
+      const inspY = document.getElementById('insp-y');
+      const inspW = document.getElementById('insp-w');
+      const inspH = document.getElementById('insp-h');
+
+      let toastTimer = null;
+      function showToast(msg) {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toastEl.hidden = true; }, 2500);
+      }
+
+      if (READ_ONLY && editToggleBtn) editToggleBtn.hidden = true;
+
+      function getCurrentPage() {
+        return state.pages.find(function (p) { return p.id === activeTabId; }) || state.pages[0];
+      }
+
+      function getCurrentSheet() {
+        const page = getCurrentPage();
+        return page.sheets.find(function (sh) { return sh.id === activeSheetId; }) || page.sheets[0];
+      }
+
+      function getSelectedList() {
+        const sheet = getCurrentSheet();
+        if (!sheet || selectedIds.length === 0) return [];
+        return sheet.elements.filter(function (x) { return selectedIds.includes(x.id); });
+      }
+
+      function expandGroupSelection(sheet, item, additive) {
+        let idsToAdd = [item.id];
+        if (item.groupId) {
+          idsToAdd = sheet.elements
+            .filter(function (x) { return x.groupId === item.groupId; })
+            .map(function (x) { return x.id; });
+        }
+        if (additive) {
+          const allAlreadySelected = idsToAdd.every(function (id) { return selectedIds.includes(id); });
+          if (allAlreadySelected) {
+            selectedIds = selectedIds.filter(function (id) { return !idsToAdd.includes(id); });
+          } else {
+            idsToAdd.forEach(function (id) {
+              if (!selectedIds.includes(id)) selectedIds.push(id);
+            });
+          }
+        } else {
+          selectedIds = idsToAdd;
+        }
+      }
+
+      function updateGroupFrame(stage, sheet) {
+        stage.querySelectorAll('.group-frame').forEach(function (n) { n.remove(); });
+        if (!isEditing || READ_ONLY) return;
+        const selected = sheet.elements.filter(function (x) { return selectedIds.includes(x.id); });
+        if (selected.length < 2) return;
+        const minX = Math.min.apply(null, selected.map(function (x) { return x.x; }));
+        const minY = Math.min.apply(null, selected.map(function (x) { return x.y; }));
+        const maxX = Math.max.apply(null, selected.map(function (x) { return x.x + x.w; }));
+        const maxY = Math.max.apply(null, selected.map(function (x) { return x.y + x.h; }));
+        const groupIds = selected.map(function (x) { return x.groupId || ''; });
+        const isOneGroup = groupIds[0] && groupIds.every(function (g) { return g === groupIds[0]; });
+
+        const frame = document.createElement('div');
+        frame.className = 'group-frame';
+        frame.style.left = (minX - 6) + 'px';
+        frame.style.top = (minY - 6) + 'px';
+        frame.style.width = (maxX - minX + 12) + 'px';
+        frame.style.height = (maxY - minY + 12) + 'px';
+        const tag = document.createElement('span');
+        tag.className = 'group-frame-tag';
+        tag.textContent = isOneGroup ? '🔗 กลุ่ม (' + selected.length + ' ชิ้น)' : 'เลือกอยู่ ' + selected.length + ' ชิ้น';
+        frame.appendChild(tag);
+        stage.appendChild(frame);
+      }
+
+      function groupSelectedElements() {
+        const list = getSelectedList();
+        if (list.length < 2) {
+          showToast('กด Shift + คลิกเลือกอย่างน้อย 2 กล่องก่อนรวมกลุ่ม');
+          return;
+        }
+        const gid = 'grp-' + Date.now();
+        list.forEach(function (el) { el.groupId = gid; });
+        persistState();
+        renderPage(false);
+        showToast('รวมกลุ่ม ' + list.length + ' ชิ้นเรียบร้อย');
+      }
+
+      function ungroupSelectedElements() {
+        const list = getSelectedList();
+        const hadGroup = list.some(function (el) { return !!el.groupId; });
+        if (!hadGroup) return;
+        list.forEach(function (el) { delete el.groupId; });
+        persistState();
+        renderPage(false);
+        showToast('ยกเลิกกลุ่มเรียบร้อย');
+      }
+
+      function findElementAndSheet(elId) {
+        if (!elId) return null;
+        const page = getCurrentPage();
+        for (let i = 0; i < page.sheets.length; i++) {
+          const sh = page.sheets[i];
+          const el = sh.elements.find(function (x) { return x.id === elId; });
+          if (el) return { sheet: sh, element: el };
+        }
+        return null;
+      }
+
+      function snap(value) {
+        return snapToGrid ? Math.round(value / 8) * 8 : Math.round(value);
+      }
+
+      function applyThemeAndMeta() {
+        const theme = state.theme === 'dark' ? 'dark' : 'light';
+        document.body.setAttribute('data-theme', theme);
+        if (themeIcon) themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
+        if (themeText) themeText.textContent = theme === 'dark' ? 'โหมดสว่าง' : 'โหมดมืด';
+
+        const fontName = state.globalFont || 'IBM Plex Sans Thai';
+        document.documentElement.style.setProperty('--app-font', '"' + fontName + '", "Leelawadee UI", "Tahoma", sans-serif');
+        if (globalFontSelect) globalFontSelect.value = fontName;
+
+        if (brandTitleText) brandTitleText.textContent = state.brandTitle || 'Portfolio โควต้า';
+        if (footerTextEl) footerTextEl.textContent = state.footerText || '';
+      }
+
+      function applyAllScales() {
+        const stackWidth = sheetsStack.clientWidth || CANVAS_WIDTH;
+        currentScale = Math.min(1, stackWidth / CANVAS_WIDTH);
+        sheetsStack.querySelectorAll('.canvas-shell').forEach(function (shell) {
+          const stage = shell.querySelector('.canvas-stage');
+          const h = Number(stage.getAttribute('data-height')) || 520;
+          stage.style.width = CANVAS_WIDTH + 'px';
+          stage.style.height = h + 'px';
+          stage.style.transform = 'scale(' + currentScale + ')';
+          shell.style.height = Math.ceil(h * currentScale) + 'px';
+        });
+      }
+
+      function renderNav() {
+        desktopNav.textContent = '';
+        mobileNav.textContent = '';
+
+        state.pages.forEach(function (page) {
+          const isActive = page.id === activeTabId;
+
+          const db = document.createElement('button');
+          db.type = 'button';
+          db.className = 'nav-btn' + (isActive ? ' active' : '');
+          db.textContent = page.label;
+          db.addEventListener('click', function () { switchTab(page.id); });
+          desktopNav.appendChild(db);
+
+          const mb = document.createElement('button');
+          mb.type = 'button';
+          mb.className = 'nav-btn' + (isActive ? ' active' : '');
+          mb.textContent = page.label;
+          mb.addEventListener('click', function () {
+            switchTab(page.id);
+            mobileNav.hidden = true;
+            if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+          mobileNav.appendChild(mb);
+        });
+
+        refreshLinkDropdown();
+      }
+
+      function refreshLinkDropdown() {
+        if (!inspLink) return;
+        const prev = inspLink.value;
+        inspLink.textContent = '';
+        const opts = [{ value: '', label: 'ไม่มีลิงก์' }];
+        state.pages.forEach(function (p) {
+          opts.push({ value: 'tab:' + p.id, label: 'ไปแท็บ: ' + p.label });
+        });
+        opts.push({ value: 'mailto:Wildan.Art777@gmail.com', label: 'เปิดอีเมล Wildan.Art777@gmail.com' });
+        opts.push({ value: 'tel:0911994243', label: 'โทรออก 091-199-4243' });
+        opts.push({ value: 'custom', label: 'ลิงก์เว็บไซต์ภายนอก (https://...)' });
+        opts.forEach(function (o) {
+          const opt = document.createElement('option');
+          opt.value = o.value;
+          opt.textContent = o.label;
+          inspLink.appendChild(opt);
+        });
+        inspLink.value = prev;
+      }
+
+      function colorVar(name) {
+        if (name === 'accent') return 'var(--accent)';
+        if (name === 'on-accent') return 'var(--on-accent)';
+        if (name === 'soft') return 'var(--ink-soft)';
+        return 'var(--ink)';
+      }
+
+      function renderPage(animate) {
+        const page = getCurrentPage();
+        if (!page.sheets.some(function (s) { return s.id === activeSheetId; })) {
+          activeSheetId = page.sheets[0].id;
+        }
+
+        sheetsStack.textContent = '';
+        if (addBlankSheetBtn) addBlankSheetBtn.hidden = !(isEditing && !READ_ONLY);
+
+        if (animate) {
+          sheetsStack.classList.remove('tab-enter');
+          void sheetsStack.offsetWidth;
+          sheetsStack.classList.add('tab-enter');
+        }
+
+        page.sheets.forEach(function (sheet, sIdx) {
+          const block = document.createElement('div');
+          block.className = 'sheet-block';
+
+          if (isEditing && !READ_ONLY) {
+            const bar = document.createElement('div');
+            bar.className = 'sheet-bar';
+
+            const title = document.createElement('span');
+            title.className = 'sheet-bar-title';
+            title.textContent = 'แผ่นที่ ' + (sIdx + 1) + ' / ' + page.sheets.length + (sheet.id === activeSheetId ? ' (กำลังเลือก)' : '');
+            title.style.cursor = 'pointer';
+            title.addEventListener('click', function () {
+              activeSheetId = sheet.id;
+              renderPage(false);
+            });
+            bar.appendChild(title);
+
+            const ctrls = document.createElement('div');
+            ctrls.className = 'toolbar-group';
+
+            const taller = document.createElement('button');
+            taller.type = 'button'; taller.className = 'pill-btn'; taller.textContent = '+ สูง';
+            taller.addEventListener('click', function () {
+              sheet.height += 120; persistState(); renderPage(false);
+            });
+            const shorter = document.createElement('button');
+            shorter.type = 'button'; shorter.className = 'pill-btn'; shorter.textContent = '− สูง';
+            shorter.addEventListener('click', function () {
+              sheet.height = Math.max(300, sheet.height - 120); persistState(); renderPage(false);
+            });
+            const up = document.createElement('button');
+            up.type = 'button'; up.className = 'pill-btn'; up.textContent = '↑'; up.disabled = sIdx === 0;
+            up.title = 'เลื่อนแผ่นนี้ขึ้น';
+            up.addEventListener('click', function () {
+              const moved = page.sheets.splice(sIdx, 1)[0];
+              page.sheets.splice(sIdx - 1, 0, moved);
+              persistState(); renderPage(false);
+            });
+            const down = document.createElement('button');
+            down.type = 'button'; down.className = 'pill-btn'; down.textContent = '↓'; down.disabled = sIdx === page.sheets.length - 1;
+            down.title = 'เลื่อนแผ่นนี้ลง';
+            down.addEventListener('click', function () {
+              const moved = page.sheets.splice(sIdx, 1)[0];
+              page.sheets.splice(sIdx + 1, 0, moved);
+              persistState(); renderPage(false);
+            });
+            const del = document.createElement('button');
+            del.type = 'button'; del.className = 'pill-btn'; del.textContent = 'ลบแผ่น'; del.disabled = page.sheets.length <= 1;
+            del.addEventListener('click', function () {
+              if (confirm('ต้องการลบแผ่นที่ ' + (sIdx + 1) + ' ใช่หรือไม่?')) {
+                page.sheets.splice(sIdx, 1);
+                if (activeSheetId === sheet.id) activeSheetId = page.sheets[0].id;
+                selectedIds = [];
+                persistState(); renderPage(false);
+              }
+            });
+
+            ctrls.appendChild(taller);
+            ctrls.appendChild(shorter);
+            if (page.sheets.length > 1) {
+              ctrls.appendChild(up);
+              ctrls.appendChild(down);
+              ctrls.appendChild(del);
+            }
+            bar.appendChild(ctrls);
+            block.appendChild(bar);
+          }
+
+          const shell = document.createElement('div');
+          shell.className = 'canvas-shell' + (isEditing && sheet.id === activeSheetId ? ' active-sheet' : '');
+
+          const stage = document.createElement('div');
+          stage.className = 'canvas-stage' + (isEditing && snapToGrid ? ' show-grid' : '');
+          stage.setAttribute('data-height', String(sheet.height));
+          stage.setAttribute('data-sheet-id', sheet.id);
+
+          stage.addEventListener('pointerdown', function (e) {
+            if (isEditing && e.target === stage) {
+              activeSheetId = sheet.id;
+              selectedIds = [];
+              renderPage(false);
+            }
+          });
+
+          const sorted = sheet.elements.slice().sort(function (a, b) {
+            return (a.z || 1) - (b.z || 1);
+          });
+
+          sorted.forEach(function (item) {
+            const isSel = isEditing && sheet.id === activeSheetId && selectedIds.includes(item.id);
+            const isSingle = isSel && selectedIds.length === 1;
+            const el = document.createElement('div');
+            el.className = 'cv-el preset-' + (item.preset || 'transparent') +
+              (item.dotBg ? ' dot-bg' : '') +
+              (item.hover ? ' has-hover' : '') +
+              (isSel ? ' selected' : '') +
+              (isSingle ? ' single-selected' : '');
+            el.setAttribute('data-el-id', item.id);
+            el.style.left = item.x + 'px';
+            el.style.top = item.y + 'px';
+            el.style.width = item.w + 'px';
+            el.style.height = item.h + 'px';
+            el.style.zIndex = String(item.z || 1);
+            el.style.borderRadius = (item.radius != null ? item.radius : 12) + 'px';
+
+            if (item.link) el.setAttribute('data-clickable', 'true');
+            if (item.type === 'image' && !item.link) el.classList.add('has-lightbox');
+
+            const inner = document.createElement('div');
+            inner.className = 'cv-inner';
+
+            if (item.type === 'image') {
+              const imgWrap = document.createElement('div');
+              imgWrap.className = 'cv-img-wrap';
+              const fb = document.createElement('div');
+              fb.className = 'cv-img-fallback';
+              fb.textContent = item.src ? item.src : 'ไม่มีรูปภาพ';
+
+              if (item.src) {
+                const img = document.createElement('img');
+                img.src = item.src;
+                img.alt = item.alt || '';
+                img.style.objectFit = item.fit || 'cover';
+                img.style.objectPosition = item.objPos || 'center center';
+                fb.hidden = true;
+                img.addEventListener('error', function () {
+                  img.hidden = true;
+                  fb.hidden = false;
+                });
+                imgWrap.appendChild(img);
+              }
+              imgWrap.appendChild(fb);
+              inner.appendChild(imgWrap);
+            } else if (item.type === 'text') {
+              const tc = document.createElement('div');
+              tc.className = 'cv-text-content';
+              tc.style.fontFamily = (item.font && item.font !== 'inherit')
+                ? '"' + item.font + '", sans-serif'
+                : 'var(--app-font)';
+              tc.style.fontSize = (item.fontSize || 16) + 'px';
+              tc.style.fontWeight = item.fontWeight || '400';
+              tc.style.textAlign = item.align || 'left';
+              tc.style.color = colorVar(item.color || 'ink');
+              tc.textContent = item.text || '';
+              inner.appendChild(tc);
+            }
+
+            el.appendChild(inner);
+
+            if (isEditing && !READ_ONLY) {
+              ['se', 'e', 's'].forEach(function (dir) {
+                const handle = document.createElement('div');
+                handle.className = 'resize-handle resize-' + dir;
+                handle.setAttribute('data-resize', dir);
+                el.appendChild(handle);
+              });
+              attachEditPointerHandlers(el, item, sheet);
+            } else {
+              el.addEventListener('click', function () {
+                if (item.link) {
+                  if (item.link.startsWith('tab:')) {
+                    switchTab(item.link.slice(4));
+                  } else if (item.link.startsWith('http://') || item.link.startsWith('https://')) {
+                    window.open(item.link, '_blank', 'noopener,noreferrer');
+                  } else {
+                    window.location.href = item.link;
+                  }
+                } else if (item.type === 'image' && item.src) {
+                  lightboxImg.src = item.src;
+                  lightboxImg.alt = item.alt || '';
+                  lightboxModal.hidden = false;
+                }
+              });
+            }
+
+            stage.appendChild(el);
+          });
+
+          if (sheet.id === activeSheetId) updateGroupFrame(stage, sheet);
+
+          shell.appendChild(stage);
+          block.appendChild(shell);
+          sheetsStack.appendChild(block);
+        });
+
+        applyAllScales();
+        syncInspector();
+      }
+
+      function attachEditPointerHandlers(el, item, sheet) {
+        el.addEventListener('pointerdown', function (e) {
+          if (e.button !== 0 && e.pointerType === 'mouse') return;
+          e.stopPropagation();
+
+          const resizeDir = e.target.getAttribute('data-resize');
+          const additive = e.shiftKey || e.ctrlKey || e.metaKey;
+
+          if (activeSheetId !== sheet.id) {
+            activeSheetId = sheet.id;
+            selectedIds = [];
+          }
+
+          if (additive && !resizeDir) {
+            expandGroupSelection(sheet, item, true);
+            renderPage(false);
+            return;
+          }
+
+          if (!selectedIds.includes(item.id)) {
+            expandGroupSelection(sheet, item, false);
+          }
+
+          const stageEl = el.closest('.canvas-stage');
+          document.querySelectorAll('.cv-el.selected').forEach(function (n) {
+            n.classList.remove('selected', 'single-selected');
+          });
+          document.querySelectorAll('.canvas-shell.active-sheet').forEach(function (n) { n.classList.remove('active-sheet'); });
+          const shShell = el.closest('.canvas-shell');
+          if (shShell) shShell.classList.add('active-sheet');
+
+          const activeItems = sheet.elements.filter(function (x) { return selectedIds.includes(x.id); });
+          activeItems.forEach(function (ai) {
+            const node = stageEl.querySelector('[data-el-id="' + ai.id + '"]');
+            if (node) {
+              node.classList.add('selected');
+              if (activeItems.length === 1) node.classList.add('single-selected');
+            }
+          });
+          updateGroupFrame(stageEl, sheet);
+          syncInspector();
+
+          const startX = e.clientX;
+          const startY = e.clientY;
+          const origW = item.w;
+          const origH = item.h;
+          const origX = item.x;
+          const origY = item.y;
+          const snapshot = activeItems.map(function (ai) {
+            return { item: ai, node: stageEl.querySelector('[data-el-id="' + ai.id + '"]'), x: ai.x, y: ai.y };
+          });
+          const gMinX = Math.min.apply(null, snapshot.map(function (s) { return s.x; }));
+          const gMinY = Math.min.apply(null, snapshot.map(function (s) { return s.y; }));
+          const gMaxX = Math.max.apply(null, snapshot.map(function (s) { return s.x + s.item.w; }));
+          const gMaxY = Math.max.apply(null, snapshot.map(function (s) { return s.y + s.item.h; }));
+
+          el.setPointerCapture(e.pointerId);
+
+          function onMove(ev) {
+            const dxRaw = (ev.clientX - startX) / currentScale;
+            const dyRaw = (ev.clientY - startY) / currentScale;
+            if (resizeDir && activeItems.length === 1) {
+              if (resizeDir.includes('e')) {
+                item.w = Math.max(32, Math.min(CANVAS_WIDTH - origX, snap(origW + dxRaw)));
+                el.style.width = item.w + 'px';
+              }
+              if (resizeDir.includes('s')) {
+                item.h = Math.max(24, snap(origH + dyRaw));
+                el.style.height = item.h + 'px';
+              }
+              if (inspW) { inspW.value = item.w; inspH.value = item.h; }
+            } else {
+              let dx = snap(dxRaw);
+              let dy = snap(dyRaw);
+              if (gMinX + dx < 0) dx = -gMinX;
+              if (gMaxX + dx > CANVAS_WIDTH) dx = CANVAS_WIDTH - gMaxX;
+              if (gMinY + dy < 0) dy = -gMinY;
+              if (gMaxY + dy > sheet.height) dy = sheet.height - gMaxY;
+
+              snapshot.forEach(function (s) {
+                s.item.x = s.x + dx;
+                s.item.y = s.y + dy;
+                if (s.node) {
+                  s.node.style.left = s.item.x + 'px';
+                  s.node.style.top = s.item.y + 'px';
+                }
+              });
+              updateGroupFrame(stageEl, sheet);
+              if (inspX && activeItems.length === 1) {
+                inspX.value = item.x;
+                inspY.value = item.y;
+              }
+            }
+          }
+
+          function onUp(ev) {
+            el.releasePointerCapture(ev.pointerId);
+            el.removeEventListener('pointermove', onMove);
+            el.removeEventListener('pointerup', onUp);
+            el.removeEventListener('pointercancel', onUp);
+            persistState();
+          }
+
+          el.addEventListener('pointermove', onMove);
+          el.addEventListener('pointerup', onUp);
+          el.addEventListener('pointercancel', onUp);
+        });
+
+        el.addEventListener('dblclick', function (e) {
+          e.stopPropagation();
+          activeSheetId = sheet.id;
+          selectedIds = [item.id];
+          renderPage(false);
+          if (item.type === 'text' && inspText) inspText.focus();
+          else if (item.type === 'image' && inspImgPath) inspImgPath.focus();
+        });
+      }
+
+      function syncInspector() {
+        if (!inspector) return;
+        const selectedList = getSelectedList();
+        if (!isEditing || READ_ONLY || selectedList.length === 0) {
+          inspector.hidden = true;
+          return;
+        }
+        inspector.hidden = false;
+
+        const hasMultiple = selectedList.length > 1;
+        const uniqueGroups = Array.from(new Set(selectedList.map(function (x) { return x.groupId || ''; })));
+        const isSingleGroup = hasMultiple && uniqueGroups.length === 1 && uniqueGroups[0] !== '';
+        const anyGrouped = selectedList.some(function (x) { return !!x.groupId; });
+
+        if (groupBtn) groupBtn.hidden = !(hasMultiple && !isSingleGroup);
+        if (ungroupBtn) ungroupBtn.hidden = !anyGrouped;
+
+        if (hasMultiple) {
+          inspectorTitle.textContent = isSingleGroup
+            ? '🔗 กลุ่มที่เลือก (' + selectedList.length + ' ชิ้น)'
+            : 'เลือกอยู่ ' + selectedList.length + ' องค์ประกอบ';
+          if (multiSelectInfo) multiSelectInfo.hidden = false;
+          if (inspectorGridFields) inspectorGridFields.hidden = true;
+          return;
+        }
+
+        if (multiSelectInfo) multiSelectInfo.hidden = true;
+        if (inspectorGridFields) inspectorGridFields.hidden = false;
+
+        const item = selectedList[0];
+        const typeLabel = item.type === 'image' ? 'รูปภาพ' : (item.type === 'box' ? 'กล่อง/พื้นหลัง' : 'ข้อความ');
+        inspectorTitle.textContent = 'ตั้งค่า: ' + typeLabel + (item.groupId ? ' (อยู่ในกลุ่ม)' : '');
+
+        const isText = item.type === 'text';
+        const isImg = item.type === 'image';
+
+        inspTextWrap.hidden = !isText;
+        inspFontWrap.hidden = !isText;
+        inspSizeWrap.hidden = !isText;
+        inspWeightWrap.hidden = !isText;
+        inspAlignWrap.hidden = !isText;
+        inspImageWrap.hidden = !isImg;
+        inspFitWrap.hidden = !isImg;
+
+        if (isText) {
+          inspText.value = item.text || '';
+          inspFont.value = item.font || 'inherit';
+          inspSize.value = item.fontSize || 16;
+          inspWeight.value = item.fontWeight || '400';
+          inspAlign.value = item.align || 'left';
+        }
+        if (isImg) {
+          inspImgPath.value = (item.src && !item.src.startsWith('data:')) ? item.src : '';
+          inspFit.value = item.fit || 'cover';
+        }
+
+        inspPreset.value = item.preset || 'transparent';
+        inspRadius.value = item.radius != null ? item.radius : 12;
+        inspTextColor.value = item.color || 'ink';
+
+        const linkVal = item.link || '';
+        const isCustomUrl = linkVal.startsWith('http://') || linkVal.startsWith('https://');
+        if (isCustomUrl) {
+          inspLink.value = 'custom';
+          inspCustomUrlWrap.hidden = false;
+          inspCustomUrl.value = linkVal;
+        } else {
+          inspLink.value = linkVal;
+          inspCustomUrlWrap.hidden = true;
+          inspCustomUrl.value = '';
+        }
+
+        inspX.value = item.x;
+        inspY.value = item.y;
+        inspW.value = item.w;
+        inspH.value = item.h;
+      }
+
+      function switchTab(tabId) {
+        const targetPage = state.pages.find(function (p) { return p.id === tabId; });
+        if (!targetPage) return;
+        activeTabId = tabId;
+        activeSheetId = targetPage.sheets[0].id;
+        selectedIds = [];
+        if (window.location.hash !== '#' + tabId) {
+          history.pushState(null, '', '#' + tabId);
+        }
+        renderNav();
+        renderPage(true);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // ===== Global Navigation & Mode Toggles =====
+      if (brandLink) {
+        brandLink.addEventListener('click', function (e) {
+          e.preventDefault();
+          switchTab(state.pages[0].id);
+        });
+      }
+      if (footerHomeLink) {
+        footerHomeLink.addEventListener('click', function (e) {
+          e.preventDefault();
+          switchTab(state.pages[0].id);
+        });
+      }
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', function () {
+          const open = mobileNav.hidden;
+          mobileNav.hidden = !open;
+          mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        });
+      }
+
+      themeToggleBtn.addEventListener('click', function () {
+        state.theme = state.theme === 'dark' ? 'light' : 'dark';
+        applyThemeAndMeta();
+        persistState();
+      });
+
+      if (editToggleBtn && !READ_ONLY) {
+        editToggleBtn.addEventListener('click', function () {
+          isEditing = !isEditing;
+          document.body.classList.toggle('is-editing', isEditing);
+          editToggleBtn.classList.toggle('active', isEditing);
+          editorBar.hidden = !isEditing;
+          editorHint.hidden = !isEditing;
+          editIcon.textContent = isEditing ? '✅' : '✏️';
+          editText.textContent = isEditing ? 'เสร็จสิ้น' : 'จัดหน้า / แก้ไข';
+          if (!isEditing) selectedIds = [];
+          renderPage(false);
+        });
+      }
+
+      function maxZ(sheet) {
+        return sheet.elements.reduce(function (m, x) { return Math.max(m, x.z || 1); }, 0);
+      }
+      function minZ(sheet) {
+        return sheet.elements.reduce(function (m, x) { return Math.min(m, x.z || 1); }, 1);
+      }
+
+      function addElement(elObj) {
+        const sheet = getCurrentSheet();
+        elObj.id = elObj.type + '-' + Date.now();
+        elObj.z = maxZ(sheet) + 1;
+        sheet.elements.push(elObj);
+        selectedIds = [elObj.id];
+        persistState();
+        renderPage(false);
+        showToast('เพิ่มลงในแผ่นที่กำลังเลือกแล้ว');
+      }
+
+      function renderTabsManager() {
+        tabsListEl.textContent = '';
+        state.pages.forEach(function (page, idx) {
+          const row = document.createElement('div');
+          row.className = 'tab-row';
+
+          const input = document.createElement('input');
+          input.type = 'text';
+          input.value = page.label;
+          input.addEventListener('input', function () {
+            page.label = input.value || 'หน้าไม่มีชื่อ';
+            persistState();
+            renderNav();
+          });
+          row.appendChild(input);
+
+          const leftBtn = document.createElement('button');
+          leftBtn.type = 'button'; leftBtn.className = 'icon-btn'; leftBtn.textContent = '↑';
+          leftBtn.disabled = idx === 0;
+          leftBtn.addEventListener('click', function () {
+            const moved = state.pages.splice(idx, 1)[0];
+            state.pages.splice(idx - 1, 0, moved);
+            persistState(); renderNav(); renderTabsManager();
+          });
+
+          const rightBtn = document.createElement('button');
+          rightBtn.type = 'button'; rightBtn.className = 'icon-btn'; rightBtn.textContent = '↓';
+          rightBtn.disabled = idx === state.pages.length - 1;
+          rightBtn.addEventListener('click', function () {
+            const moved = state.pages.splice(idx, 1)[0];
+            state.pages.splice(idx + 1, 0, moved);
+            persistState(); renderNav(); renderTabsManager();
+          });
+
+          const goBtn = document.createElement('button');
+          goBtn.type = 'button'; goBtn.className = 'pill-btn'; goBtn.textContent = 'ไปหน้านี้';
+          goBtn.addEventListener('click', function () {
+            manageTabsModal.hidden = true;
+            switchTab(page.id);
+          });
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button'; delBtn.className = 'icon-btn'; delBtn.textContent = '🗑';
+          delBtn.disabled = state.pages.length <= 1;
+          delBtn.addEventListener('click', function () {
+            if (confirm('ต้องการลบแท็บ "' + page.label + '" และทุกแผ่นในแท็บนี้ใช่หรือไม่?')) {
+              state.pages.splice(idx, 1);
+              if (activeTabId === page.id) {
+                activeTabId = state.pages[0].id;
+                activeSheetId = state.pages[0].sheets[0].id;
+              }
+              selectedIds = [];
+              persistState(); renderNav(); renderPage(false); renderTabsManager();
+            }
+          });
+
+          row.appendChild(leftBtn);
+          row.appendChild(rightBtn);
+          row.appendChild(goBtn);
+          row.appendChild(delBtn);
+          tabsListEl.appendChild(row);
+        });
+      }
+
+      if (!READ_ONLY && editorBar) {
+        // ===== Smart Auto-Builder Generator (WYSIWYG Preview + Insert) =====
+        function estimateTextHeight(text, fontSize, boxWidth, extraPad) {
+          const pad = extraPad || 18;
+          if (!text) return 0;
+          const usableW = Math.max(80, boxWidth - 24);
+          // Conservative Thai average glyph width (~0.56em) so text never clips
+          const charsPerLine = Math.max(6, Math.floor(usableW / (fontSize * 0.56)));
+          const paragraphs = String(text).split('\n');
+          let lines = 0;
+          paragraphs.forEach(function (line) {
+            if (!line.trim()) lines += 0.8;
+            else lines += Math.max(1, Math.ceil(line.length / charsPerLine));
+          });
+          return Math.ceil(lines * fontSize * 1.56 + pad);
+        }
+
+        function buildGeneratedSheetData() {
+          const badge = genBadge ? genBadge.value.trim() : '';
+          const title = (genTitle && genTitle.value.trim()) ? genTitle.value.trim() : 'หัวข้อผลงานของคุณ';
+          const body = genBody ? genBody.value.trim() : '';
+          const meta = genMeta ? genMeta.value.trim() : '';
+          const styleMode = genStyle ? genStyle.value : 'card';
+          const imgs = genImages.slice(0, 4);
+          const count = imgs.length;
+
+          let layout = genLayout ? genLayout.value : 'auto';
+          if (layout === 'auto') {
+            if (count === 0) layout = 'text-only';
+            else if (count === 1) layout = 'split-left';
+            else layout = 'gallery';
+          }
+          if (count === 0) layout = 'text-only';
+          if (count > 1 && (layout === 'split-left' || layout === 'split-right')) layout = 'gallery';
+
+          const cardPreset = styleMode === 'tint' ? 'tint' : (styleMode === 'clean' ? 'transparent' : 'card');
+          const bgElements = [];
+          const elements = [];
+          const padX = 28;
+          const innerX = 56;
+          const innerW = 848;
+          let curY = 48;
+
+          if (layout === 'split-left' || layout === 'split-right') {
+            const imgW = 368;
+            const textW = innerW - imgW - 32;
+            const isLeft = layout === 'split-left';
+            const imgX = isLeft ? innerX : innerX + textW + 32;
+            const textX = isLeft ? innerX + imgW + 32 : innerX;
+
+            const badgeH = badge ? 34 : 0;
+            const titleH = Math.max(48, estimateTextHeight(title, 28, textW, 12));
+            const bodyH = body ? Math.max(60, estimateTextHeight(body, 16, textW, 16)) : 0;
+            const metaH = meta ? Math.max(54, estimateTextHeight(meta, 14.5, textW, 20)) : 0;
+
+            let textTotal = badgeH + (badge ? 10 : 0) + titleH + (body ? 10 + bodyH : 0) + (meta ? 14 + metaH : 0);
+            const contentH = Math.max(296, textTotal);
+            const cardH = contentH + 56;
+
+            bgElements.push({ id: 'g-bg', type: 'box', x: padX, y: 24, w: 904, h: cardH, z: 1, preset: cardPreset, radius: 22, text: '' });
+            elements.push({ id: 'g-img-0', type: 'image', x: imgX, y: 52, w: imgW, h: Math.min(360, contentH), z: 2, src: imgs[0], alt: title, fit: 'cover', radius: 16, preset: 'tint' });
+
+            let ty = 52 + Math.max(0, Math.round((contentH - textTotal) / 2));
+            if (badge) {
+              elements.push({ id: 'g-badge', type: 'text', x: textX, y: ty, w: Math.min(260, textW), h: badgeH, z: 3, text: badge, fontSize: 13, fontWeight: '700', align: 'center', color: 'accent', preset: 'soft', radius: 999 });
+              ty += badgeH + 10;
+            }
+            elements.push({ id: 'g-title', type: 'text', x: textX, y: ty, w: textW, h: titleH, z: 4, text: title, fontSize: 28, fontWeight: '700', align: 'left', color: 'ink', preset: 'transparent', radius: 8 });
+            ty += titleH;
+            if (body) {
+              ty += 10;
+              elements.push({ id: 'g-body', type: 'text', x: textX, y: ty, w: textW, h: bodyH, z: 5, text: body, fontSize: 16, fontWeight: '400', align: 'left', color: 'soft', preset: 'transparent', radius: 8 });
+              ty += bodyH;
+            }
+            if (meta) {
+              ty += 14;
+              elements.push({ id: 'g-meta', type: 'text', x: textX, y: ty, w: textW, h: metaH, z: 6, text: meta, fontSize: 14.5, fontWeight: '500', align: 'left', color: 'ink', preset: 'soft', radius: 12 });
+            }
+            return { height: cardH + 48, elements: bgElements.concat(elements), layoutLabel: isLeft ? 'รูปซ้าย / ข้อความขวา' : 'ข้อความซ้าย / รูปขวา' };
+          }
+
+          // Top header (for text-only, card-top, gallery)
+          if (badge) {
+            elements.push({ id: 'g-badge', type: 'text', x: innerX, y: curY, w: 240, h: 34, z: 2, text: badge, fontSize: 13, fontWeight: '700', align: 'center', color: 'accent', preset: 'soft', radius: 999 });
+            curY += 46;
+          }
+          const titleH = Math.max(50, estimateTextHeight(title, 30, innerW, 12));
+          elements.push({ id: 'g-title', type: 'text', x: innerX, y: curY, w: innerW, h: titleH, z: 3, text: title, fontSize: 30, fontWeight: '700', align: count === 0 ? 'center' : 'left', color: 'ink', preset: 'transparent', radius: 8 });
+          curY += titleH + 14;
+
+          // Images area
+          if (count === 1) {
+            elements.push({ id: 'g-img-0', type: 'image', x: innerX, y: curY, w: innerW, h: 340, z: 4, src: imgs[0], alt: title, fit: 'cover', radius: 16, preset: 'tint' });
+            curY += 358;
+          } else if (count === 2) {
+            const w = Math.floor((innerW - 20) / 2);
+            imgs.forEach(function (src, i) {
+              elements.push({ id: 'g-img-' + i, type: 'image', x: innerX + i * (w + 20), y: curY, w: w, h: 256, z: 4 + i, src: src, alt: title, fit: 'cover', radius: 14, preset: 'tint' });
+            });
+            curY += 276;
+          } else if (count === 3) {
+            const w = Math.floor((innerW - 32) / 3);
+            imgs.forEach(function (src, i) {
+              elements.push({ id: 'g-img-' + i, type: 'image', x: innerX + i * (w + 16), y: curY, w: w, h: 210, z: 4 + i, src: src, alt: title, fit: 'cover', radius: 14, preset: 'tint' });
+            });
+            curY += 230;
+          } else if (count >= 4) {
+            const w = Math.floor((innerW - 20) / 2);
+            const h = 216;
+            imgs.slice(0, 4).forEach(function (src, i) {
+              const col = i % 2;
+              const row = Math.floor(i / 2);
+              elements.push({ id: 'g-img-' + i, type: 'image', x: innerX + col * (w + 20), y: curY + row * (h + 16), w: w, h: h, z: 4 + i, src: src, alt: title, fit: 'cover', radius: 14, preset: 'tint' });
+            });
+            curY += (h * 2 + 16) + 20;
+          }
+
+          if (body) {
+            const bodyH = Math.max(56, estimateTextHeight(body, 16.5, innerW, 18));
+            elements.push({ id: 'g-body', type: 'text', x: innerX, y: curY, w: innerW, h: bodyH, z: 10, text: body, fontSize: 16.5, fontWeight: '400', align: count === 0 ? 'center' : 'left', color: 'soft', preset: 'transparent', radius: 8 });
+            curY += bodyH + 14;
+          }
+
+          if (meta) {
+            const metaH = Math.max(56, estimateTextHeight(meta, 15, innerW, 22));
+            elements.push({ id: 'g-meta', type: 'text', x: innerX, y: curY, w: innerW, h: metaH, z: 11, text: meta, fontSize: 15, fontWeight: '500', align: 'left', color: 'ink', preset: 'soft', radius: 14 });
+            curY += metaH + 12;
+          }
+
+          const cardH = Math.max(280, curY - 12);
+          bgElements.push({ id: 'g-bg', type: 'box', x: padX, y: 24, w: 904, h: cardH, z: 1, preset: cardPreset, radius: 22, text: '' });
+          const labelMap = {
+            'text-only': 'การ์ดข้อความเด่น',
+            'card-top': 'รูปด้านบน / ข้อความล่าง',
+            'gallery': 'แกลเลอรี ' + count + ' รูป'
+          };
+          return { height: cardH + 48, elements: bgElements.concat(elements), layoutLabel: labelMap[layout] || 'อัตโนมัติ' };
+        }
+
+        function renderGenThumbs() {
+          if (!genThumbs) return;
+          genThumbs.textContent = '';
+          genImages.forEach(function (src, idx) {
+            const box = document.createElement('div');
+            box.className = 'gen-thumb';
+            const img = document.createElement('img');
+            img.src = src;
+            img.alt = 'รูปที่ ' + (idx + 1);
+            box.appendChild(img);
+
+            const bar = document.createElement('div');
+            bar.className = 'gen-thumb-bar';
+            const moveGrp = document.createElement('div');
+            moveGrp.style.display = 'flex';
+            moveGrp.style.gap = '3px';
+            if (idx > 0) {
+              const l = document.createElement('button');
+              l.type = 'button'; l.className = 'gen-thumb-btn'; l.textContent = '←';
+              l.addEventListener('click', function () {
+                const t = genImages[idx - 1]; genImages[idx - 1] = genImages[idx]; genImages[idx] = t;
+                renderGenThumbs(); renderGenPreview();
+              });
+              moveGrp.appendChild(l);
+            }
+            if (idx < genImages.length - 1) {
+              const r = document.createElement('button');
+              r.type = 'button'; r.className = 'gen-thumb-btn'; r.textContent = '→';
+              r.addEventListener('click', function () {
+                const t = genImages[idx + 1]; genImages[idx + 1] = genImages[idx]; genImages[idx] = t;
+                renderGenThumbs(); renderGenPreview();
+              });
+              moveGrp.appendChild(r);
+            }
+            const rm = document.createElement('button');
+            rm.type = 'button'; rm.className = 'gen-thumb-btn'; rm.textContent = '✕';
+            rm.addEventListener('click', function () {
+              genImages.splice(idx, 1);
+              renderGenThumbs(); renderGenPreview();
+            });
+            bar.appendChild(moveGrp);
+            bar.appendChild(rm);
+            box.appendChild(bar);
+            genThumbs.appendChild(box);
+          });
+        }
+
+        function renderGenPreview() {
+          if (!genPreviewStage || !genPreviewShell || smartGenModal.hidden) return;
+          const data = buildGeneratedSheetData();
+          if (genPreviewInfo) genPreviewInfo.textContent = data.layoutLabel + ' • ' + data.elements.length + ' ชิ้น';
+
+          genPreviewStage.textContent = '';
+          genPreviewStage.style.width = CANVAS_WIDTH + 'px';
+          genPreviewStage.style.height = data.height + 'px';
+
+          data.elements.slice().sort(function (a, b) { return (a.z || 1) - (b.z || 1); }).forEach(function (item) {
+            const el = document.createElement('div');
+            el.className = 'cv-el preset-' + (item.preset || 'transparent');
+            el.style.left = item.x + 'px';
+            el.style.top = item.y + 'px';
+            el.style.width = item.w + 'px';
+            el.style.height = item.h + 'px';
+            el.style.zIndex = String(item.z || 1);
+            el.style.borderRadius = (item.radius != null ? item.radius : 12) + 'px';
+
+            const inner = document.createElement('div');
+            inner.className = 'cv-inner';
+            if (item.type === 'image') {
+              const iw = document.createElement('div');
+              iw.className = 'cv-img-wrap';
+              const im = document.createElement('img');
+              im.src = item.src;
+              im.alt = item.alt || '';
+              im.style.objectFit = item.fit || 'cover';
+              iw.appendChild(im);
+              inner.appendChild(iw);
+            } else if (item.type === 'text') {
+              const tc = document.createElement('div');
+              tc.className = 'cv-text-content';
+              tc.style.fontFamily = 'var(--app-font)';
+              tc.style.fontSize = (item.fontSize || 16) + 'px';
+              tc.style.fontWeight = item.fontWeight || '400';
+              tc.style.textAlign = item.align || 'left';
+              tc.style.color = colorVar(item.color || 'ink');
+              tc.textContent = item.text || '';
+              inner.appendChild(tc);
+            }
+            el.appendChild(inner);
+            genPreviewStage.appendChild(el);
+          });
+
+          const sw = genPreviewShell.clientWidth || 560;
+          const sc = Math.min(1, sw / CANVAS_WIDTH);
+          genPreviewStage.style.transform = 'scale(' + sc + ')';
+          genPreviewShell.style.height = Math.ceil(data.height * sc) + 'px';
+        }
+
+        const smartGenBtn = document.getElementById('smart-gen-btn');
+        if (smartGenBtn) {
+          smartGenBtn.addEventListener('click', function () {
+            genImages = [];
+            genBadge.value = '';
+            genTitle.value = '';
+            genBody.value = '';
+            genMeta.value = '';
+            genImgPathInput.value = '';
+            genLayout.value = 'auto';
+            genStyle.value = 'card';
+            genDest.value = 'sheet';
+            genAutoGroup.checked = true;
+            renderGenThumbs();
+            smartGenModal.hidden = false;
+            renderGenPreview();
+            genTitle.focus();
+          });
+        }
+        document.getElementById('gen-close-btn').addEventListener('click', function () { smartGenModal.hidden = true; });
+        document.getElementById('gen-cancel-btn').addEventListener('click', function () { smartGenModal.hidden = true; });
+        [genBadge, genTitle, genBody, genMeta].forEach(function (inp) {
+          inp.addEventListener('input', renderGenPreview);
+        });
+        [genLayout, genStyle].forEach(function (sel) {
+          sel.addEventListener('change', renderGenPreview);
+        });
+
+        document.getElementById('gen-pick-files-btn').addEventListener('click', function () {
+          if (genImages.length >= 4) { showToast('แนบได้สูงสุด 4 รูปครับ'); return; }
+          genFileInput.value = '';
+          genFileInput.click();
+        });
+        genFileInput.addEventListener('change', function () {
+          const files = Array.from(genFileInput.files || []).filter(function (f) { return f.type.startsWith('image/'); });
+          const remain = Math.max(0, 4 - genImages.length);
+          if (files.length > remain) showToast('เลือกได้เพิ่มอีก ' + remain + ' รูป (สูงสุด 4 รูป)');
+          files.slice(0, remain).forEach(function (file) {
+            const reader = new FileReader();
+            reader.onload = function (ev) {
+              const img = new Image();
+              img.onload = function () {
+                const maxW = 800;
+                const sc = img.width > maxW ? maxW / img.width : 1;
+                const cv = document.createElement('canvas');
+                cv.width = Math.round(img.width * sc);
+                cv.height = Math.round(img.height * sc);
+                cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+                genImages.push(cv.toDataURL('image/jpeg', 0.78));
+                renderGenThumbs();
+                renderGenPreview();
+              };
+              img.src = ev.target.result;
+            };
+            reader.readAsDataURL(file);
+          });
+        });
+        document.getElementById('gen-add-path-btn').addEventListener('click', function () {
+          if (genImages.length >= 4) { showToast('แนบได้สูงสุด 4 รูปครับ'); return; }
+          const p = genImgPathInput.value.trim();
+          if (!p) return;
+          genImages.push(p);
+          genImgPathInput.value = '';
+          renderGenThumbs();
+          renderGenPreview();
+        });
+
+        document.getElementById('gen-insert-btn').addEventListener('click', function () {
+          const titleVal = genTitle.value.trim();
+          if (!titleVal) { showToast('กรุณากรอกหัวข้อหลักก่อนครับ'); genTitle.focus(); return; }
+          const data = buildGeneratedSheetData();
+          const stamp = Date.now();
+          const groupId = genAutoGroup.checked ? ('grp-' + stamp) : '';
+          const newElements = data.elements.map(function (el, idx) {
+            const copy = deepClone(el);
+            copy.id = copy.type + '-' + stamp + '-' + idx;
+            if (groupId) copy.groupId = groupId;
+            return copy;
+          });
+          const newSheet = { id: 'sheet-' + stamp, height: data.height, elements: newElements };
+
+          if (genDest.value === 'tab') {
+            const newPage = { id: 'page-' + stamp, label: titleVal.slice(0, 22), sheets: [newSheet] };
+            state.pages.push(newPage);
+            activeTabId = newPage.id;
+            activeSheetId = newSheet.id;
+            if (window.location.hash !== '#' + newPage.id) history.pushState(null, '', '#' + newPage.id);
+          } else {
+            const page = getCurrentPage();
+            page.sheets.push(newSheet);
+            activeSheetId = newSheet.id;
+          }
+
+          selectedIds = newElements.map(function (x) { return x.id; });
+          smartGenModal.hidden = true;
+          persistState();
+          renderNav();
+          renderPage(true);
+          showToast('สร้างและวางหน้าใหม่เรียบร้อย — แก้ไข/ลากวางต่อได้เลย!');
+        });
+
+        window.addEventListener('resize', function () {
+          if (smartGenModal && !smartGenModal.hidden) renderGenPreview();
+        });
+
+        document.getElementById('add-heading-btn').addEventListener('click', function () {
+          addElement({ type: 'text', x: 64, y: 64, w: 420, h: 64, text: 'หัวข้อใหม่', fontSize: 32, fontWeight: '700', align: 'left', color: 'ink', preset: 'transparent', radius: 8 });
+        });
+        document.getElementById('add-text-btn').addEventListener('click', function () {
+          addElement({ type: 'text', x: 64, y: 120, w: 380, h: 120, text: 'ดับเบิลคลิกเพื่อพิมพ์ข้อความของคุณ', fontSize: 17, fontWeight: '400', align: 'left', color: 'soft', preset: 'card', radius: 14 });
+        });
+        document.getElementById('add-card-btn').addEventListener('click', function () {
+          addElement({ type: 'box', x: 80, y: 140, w: 280, h: 160, text: '', preset: 'tint', radius: 18 });
+        });
+        document.getElementById('add-image-btn').addEventListener('click', function () {
+          modalImgPath.value = '';
+          addImageModal.hidden = false;
+        });
+
+        addBlankSheetBtn.addEventListener('click', function () {
+          const page = getCurrentPage();
+          const newSheet = { id: page.id + '-s-' + Date.now(), height: 560, elements: [] };
+          page.sheets.push(newSheet);
+          activeSheetId = newSheet.id;
+          selectedIds = [];
+          persistState();
+          renderPage(false);
+          showToast('เพิ่มหน้าเปล่าด้านล่างแล้ว');
+        });
+
+        document.getElementById('manage-tabs-btn').addEventListener('click', function () {
+          newTabNameInput.value = '';
+          renderTabsManager();
+          manageTabsModal.hidden = false;
+        });
+        document.getElementById('manage-tabs-close').addEventListener('click', function () {
+          manageTabsModal.hidden = true;
+        });
+        document.getElementById('add-new-tab-btn').addEventListener('click', function () {
+          const label = newTabNameInput.value.trim() || ('หน้าใหม่ ' + (state.pages.length + 1));
+          const newId = 'page-' + Date.now();
+          const newPage = {
+            id: newId,
+            label: label,
+            sheets: [{ id: newId + '-s1', height: 560, elements: [] }]
+          };
+          state.pages.push(newPage);
+          newTabNameInput.value = '';
+          persistState();
+          renderNav();
+          renderTabsManager();
+          showToast('เพิ่มแท็บเปล่า "' + label + '" แล้ว');
+        });
+
+        document.getElementById('site-meta-btn').addEventListener('click', function () {
+          metaBrandInput.value = state.brandTitle || 'Portfolio โควต้า';
+          metaFooterInput.value = state.footerText || '';
+          siteMetaModal.hidden = false;
+        });
+        document.getElementById('site-meta-close').addEventListener('click', function () { siteMetaModal.hidden = true; });
+        document.getElementById('site-meta-cancel').addEventListener('click', function () { siteMetaModal.hidden = true; });
+        document.getElementById('site-meta-save').addEventListener('click', function () {
+          state.brandTitle = metaBrandInput.value.trim() || 'Portfolio โควต้า';
+          state.footerText = metaFooterInput.value.trim();
+          applyThemeAndMeta();
+          persistState();
+          siteMetaModal.hidden = true;
+          showToast('บันทึกหัว/ท้ายเว็บเรียบร้อย');
+        });
+
+        globalFontSelect.addEventListener('change', function () {
+          state.globalFont = globalFontSelect.value;
+          applyThemeAndMeta();
+          persistState();
+        });
+
+        snapToggleBtn.addEventListener('click', function () {
+          snapToGrid = !snapToGrid;
+          snapToggleBtn.classList.toggle('active', snapToGrid);
+          renderPage(false);
+        });
+
+        document.getElementById('export-clean-btn').addEventListener('click', function () {
+          exportHtmlFile(true, 'index.html');
+        });
+        document.getElementById('export-editable-btn').addEventListener('click', function () {
+          exportHtmlFile(false, 'portfolio-editor.html');
+        });
+
+        document.getElementById('reset-btn').addEventListener('click', function () {
+          if (confirm('ต้องการรีเซ็ตทุกหน้ากลับเป็นค่าเริ่มต้นใช่หรือไม่?')) {
+            state = normalizeState(EMBEDDED_DEFAULT);
+            try { localStorage.removeItem(STORAGE_KEY); } catch (err) {}
+            activeTabId = state.pages[0].id;
+            activeSheetId = state.pages[0].sheets[0].id;
+            selectedIds = [];
+            applyThemeAndMeta();
+            renderNav();
+            renderPage(false);
+            showToast('รีเซ็ตเรียบร้อย');
+          }
+        });
+
+        // Inspector bindings (single-element properties)
+        function firstSel() { return findElementAndSheet(selectedIds[0]); }
+        inspText.addEventListener('input', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.text = inspText.value; persistState(); renderPage(false);
+        });
+        inspFont.addEventListener('change', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.font = inspFont.value; persistState(); renderPage(false);
+        });
+        inspSize.addEventListener('input', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.fontSize = Math.max(10, Math.min(80, Number(inspSize.value) || 16));
+          persistState(); renderPage(false);
+        });
+        inspWeight.addEventListener('change', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.fontWeight = inspWeight.value; persistState(); renderPage(false);
+        });
+        inspAlign.addEventListener('change', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.align = inspAlign.value; persistState(); renderPage(false);
+        });
+        inspFit.addEventListener('change', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.fit = inspFit.value; persistState(); renderPage(false);
+        });
+        inspImgPath.addEventListener('input', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.src = inspImgPath.value.trim(); persistState(); renderPage(false);
+        });
+        document.getElementById('insp-replace-file-btn').addEventListener('click', function () {
+          pendingFileAction = 'replace';
+          hiddenFileInput.value = '';
+          hiddenFileInput.click();
+        });
+        inspPreset.addEventListener('change', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.preset = inspPreset.value; persistState(); renderPage(false);
+        });
+        inspRadius.addEventListener('input', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.radius = Math.max(0, Math.min(48, Number(inspRadius.value) || 0));
+          persistState(); renderPage(false);
+        });
+        inspTextColor.addEventListener('change', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.color = inspTextColor.value; persistState(); renderPage(false);
+        });
+        inspLink.addEventListener('change', function () {
+          const f = firstSel(); if (!f) return;
+          if (inspLink.value === 'custom') {
+            inspCustomUrlWrap.hidden = false;
+            inspCustomUrl.focus();
+          } else {
+            inspCustomUrlWrap.hidden = true;
+            inspCustomUrl.value = '';
+            f.element.link = inspLink.value;
+            persistState(); renderPage(false);
+          }
+        });
+        inspCustomUrl.addEventListener('input', function () {
+          const f = firstSel(); if (!f) return;
+          f.element.link = inspCustomUrl.value.trim();
+          persistState();
+        });
+        [[inspX, 'x', 0], [inspY, 'y', 0], [inspW, 'w', 32], [inspH, 'h', 24]].forEach(function (pair) {
+          pair[0].addEventListener('input', function () {
+            const f = firstSel(); if (!f) return;
+            f.element[pair[1]] = Math.max(pair[2], Number(pair[0].value) || 0);
+            persistState(); renderPage(false);
+          });
+        });
+
+        if (groupBtn) groupBtn.addEventListener('click', groupSelectedElements);
+        if (ungroupBtn) ungroupBtn.addEventListener('click', ungroupSelectedElements);
+
+        document.getElementById('layer-front-btn').addEventListener('click', function () {
+          const sheet = getCurrentSheet();
+          const list = getSelectedList().slice().sort(function (a, b) { return (a.z || 1) - (b.z || 1); });
+          if (list.length === 0) return;
+          let topZ = maxZ(sheet);
+          list.forEach(function (el) { el.z = ++topZ; });
+          persistState(); renderPage(false);
+        });
+        document.getElementById('layer-back-btn').addEventListener('click', function () {
+          const sheet = getCurrentSheet();
+          const list = getSelectedList().slice().sort(function (a, b) { return (b.z || 1) - (a.z || 1); });
+          if (list.length === 0) return;
+          let botZ = minZ(sheet);
+          list.forEach(function (el) { el.z = --botZ; });
+          // Normalize positive z-index order
+          const all = sheet.elements.slice().sort(function (a, b) { return (a.z || 0) - (b.z || 0); });
+          all.forEach(function (el, idx) { el.z = idx + 1; });
+          persistState(); renderPage(false);
+        });
+        document.getElementById('dup-el-btn').addEventListener('click', function () {
+          const sheet = getCurrentSheet();
+          const list = getSelectedList();
+          if (list.length === 0) return;
+          const groupMap = {};
+          const newIds = [];
+          let topZ = maxZ(sheet);
+          const sortedCopy = list.slice().sort(function (a, b) { return (a.z || 1) - (b.z || 1); });
+          sortedCopy.forEach(function (orig, idx) {
+            const copy = deepClone(orig);
+            copy.id = copy.type + '-' + Date.now() + '-' + idx;
+            copy.x = Math.min(CANVAS_WIDTH - copy.w, copy.x + 24);
+            copy.y = Math.min(sheet.height - copy.h, copy.y + 24);
+            copy.z = ++topZ;
+            if (copy.groupId) {
+              if (!groupMap[copy.groupId]) groupMap[copy.groupId] = 'grp-' + Date.now() + '-' + idx;
+              copy.groupId = groupMap[copy.groupId];
+            }
+            sheet.elements.push(copy);
+            newIds.push(copy.id);
+          });
+          selectedIds = newIds;
+          persistState(); renderPage(false);
+          showToast('ทำสำเนา ' + newIds.length + ' ชิ้นแล้ว');
+        });
+        document.getElementById('del-el-btn').addEventListener('click', function () {
+          const sheet = getCurrentSheet();
+          const list = getSelectedList();
+          if (list.length === 0) return;
+          const msg = list.length > 1 ? 'ต้องการลบทั้ง ' + list.length + ' องค์ประกอบที่เลือกใช่หรือไม่?' : 'ต้องการลบองค์ประกอบนี้ใช่หรือไม่?';
+          if (confirm(msg)) {
+            sheet.elements = sheet.elements.filter(function (x) { return !selectedIds.includes(x.id); });
+            selectedIds = [];
+            persistState(); renderPage(false);
+          }
+        });
+        document.getElementById('deselect-btn').addEventListener('click', function () {
+          selectedIds = []; renderPage(false);
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (!isEditing) return;
+          const tag = (e.target.tagName || '').toLowerCase();
+          if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+
+          if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'g') {
+            e.preventDefault();
+            if (e.shiftKey) ungroupSelectedElements();
+            else groupSelectedElements();
+            return;
+          }
+
+          if (selectedIds.length === 0) return;
+          const sheet = getCurrentSheet();
+          const list = getSelectedList();
+          if (list.length === 0) return;
+          const step = e.shiftKey ? 10 : 2;
+          const minX = Math.min.apply(null, list.map(function (x) { return x.x; }));
+          const minY = Math.min.apply(null, list.map(function (x) { return x.y; }));
+          const maxX = Math.max.apply(null, list.map(function (x) { return x.x + x.w; }));
+          const maxY = Math.max.apply(null, list.map(function (x) { return x.y + x.h; }));
+          let dx = 0, dy = 0, handled = true;
+
+          if (e.key === 'ArrowLeft') dx = -Math.min(step, minX);
+          else if (e.key === 'ArrowRight') dx = Math.min(step, CANVAS_WIDTH - maxX);
+          else if (e.key === 'ArrowUp') dy = -Math.min(step, minY);
+          else if (e.key === 'ArrowDown') dy = Math.min(step, sheet.height - maxY);
+          else if (e.key === 'Delete' || e.key === 'Backspace') {
+            const msg = list.length > 1 ? 'ต้องการลบทั้ง ' + list.length + ' องค์ประกอบที่เลือกใช่หรือไม่?' : 'ต้องการลบองค์ประกอบนี้ใช่หรือไม่?';
+            if (confirm(msg)) {
+              sheet.elements = sheet.elements.filter(function (x) { return !selectedIds.includes(x.id); });
+              selectedIds = [];
+            }
+          } else handled = false;
+
+          if (handled) {
+            e.preventDefault();
+            if (dx !== 0 || dy !== 0) {
+              list.forEach(function (el) { el.x += dx; el.y += dy; });
+            }
+            persistState(); renderPage(false);
+          }
+        });
+
+        document.getElementById('modal-pick-file-btn').addEventListener('click', function () {
+          pendingFileAction = 'add';
+          hiddenFileInput.value = '';
+          hiddenFileInput.click();
+        });
+        document.getElementById('modal-img-cancel').addEventListener('click', function () {
+          addImageModal.hidden = true;
+        });
+        document.getElementById('modal-img-confirm').addEventListener('click', function () {
+          const p = modalImgPath.value.trim();
+          if (!p) { showToast('กรุณากรอกพาธไฟล์รูปภาพ'); return; }
+          addImageModal.hidden = true;
+          addElement({ type: 'image', x: 64, y: 64, w: 320, h: 220, src: p, alt: '', fit: 'cover', radius: 14, preset: 'tint' });
+        });
+
+        hiddenFileInput.addEventListener('change', function () {
+          const file = hiddenFileInput.files && hiddenFileInput.files[0];
+          if (!file || !file.type.startsWith('image/')) return;
+          const reader = new FileReader();
+          reader.onload = function (ev) {
+            const img = new Image();
+            img.onload = function () {
+              const maxW = 900;
+              const sc = img.width > maxW ? maxW / img.width : 1;
+              const cv = document.createElement('canvas');
+              cv.width = Math.round(img.width * sc);
+              cv.height = Math.round(img.height * sc);
+              cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+              const dataUrl = cv.toDataURL('image/jpeg', 0.80);
+
+              if (pendingFileAction === 'replace') {
+                const f = firstSel();
+                if (f && f.element.type === 'image') {
+                  f.element.src = dataUrl;
+                  persistState(); renderPage(false);
+                  showToast('เปลี่ยนรูปภาพเรียบร้อย');
+                }
+              } else {
+                addImageModal.hidden = true;
+                const w = 320;
+                const h = Math.max(120, Math.min(360, Math.round(w * (cv.height / cv.width))));
+                addElement({ type: 'image', x: 64, y: 64, w: w, h: h, src: dataUrl, alt: file.name, fit: 'cover', radius: 14, preset: 'tint' });
+              }
+            };
+            img.src = ev.target.result;
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      function exportHtmlFile(readOnly, filename) {
+        const clone = document.documentElement.cloneNode(true);
+        const body = clone.querySelector('body');
+        body.classList.remove('is-editing');
+        body.setAttribute('data-theme', state.theme === 'dark' ? 'dark' : 'light');
+
+        clone.querySelector('meta[name="portfolio-readonly"]').setAttribute('content', readOnly ? 'true' : 'false');
+        const safeJson = JSON.stringify(state, null, 2).replace(/<\//g, '<\\/');
+        clone.querySelector('#portfolio-data').textContent = '\n' + safeJson + '\n  ';
+
+        const dn = clone.querySelector('#desktop-nav'); if (dn) dn.textContent = '';
+        const mn = clone.querySelector('#mobile-nav'); if (mn) mn.textContent = '';
+        const ss = clone.querySelector('#sheets-stack'); if (ss) ss.textContent = '';
+        ['#toast', '#lightbox-modal', '#add-image-modal', '#manage-tabs-modal', '#site-meta-modal', '#smart-gen-modal', '#editor-bar', '#editor-hint', '#inspector-drawer', '#add-blank-sheet-btn'].forEach(function (sel) {
+          const n = clone.querySelector(sel); if (n) n.hidden = true;
+        });
+
+        if (readOnly) {
+          ['#edit-toggle-btn', '#editor-bar', '#editor-hint', '#inspector-drawer', '#add-blank-sheet-btn', '#hidden-file-input', '#add-image-modal', '#manage-tabs-modal', '#site-meta-modal', '#smart-gen-modal', '#gen-file-input'].forEach(function (sel) {
+            const n = clone.querySelector(sel); if (n) n.remove();
+          });
+        } else {
+          const btn = clone.querySelector('#edit-toggle-btn');
+          if (btn) {
+            btn.classList.remove('active');
+            const ic = btn.querySelector('#edit-icon'); if (ic) ic.textContent = '✏️';
+            const tx = btn.querySelector('#edit-text'); if (tx) tx.textContent = 'จัดหน้า / แก้ไข';
+          }
+        }
+
+        const html = '<!DOCTYPE html>\n' + clone.outerHTML;
+        const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast(readOnly ? 'ดาวน์โหลด index.html (ส่งกรรมการ) แล้ว' : 'ดาวน์โหลด portfolio-editor.html (แก้ไขต่อได้) แล้ว');
+      }
+
+      document.getElementById('lightbox-close-btn').addEventListener('click', function () {
+        lightboxModal.hidden = true;
+      });
+      lightboxModal.addEventListener('click', function (e) {
+        if (e.target === lightboxModal) lightboxModal.hidden = true;
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          lightboxModal.hidden = true;
+          if (addImageModal) addImageModal.hidden = true;
+          if (manageTabsModal) manageTabsModal.hidden = true;
+          if (siteMetaModal) siteMetaModal.hidden = true;
+          if (smartGenModal) smartGenModal.hidden = true;
+        }
+      });
+
+      window.addEventListener('resize', applyAllScales);
+      window.addEventListener('hashchange', function () {
+        const h = window.location.hash.replace('#', '');
+        if (h && h !== activeTabId) switchTab(h);
+      });
+
+      applyThemeAndMeta();
+      renderNav();
+      renderPage(false);
+    })();
+  </script>
+
+
+</body></html>
